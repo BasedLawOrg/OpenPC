@@ -1,0 +1,16 @@
+{
+ "generated": "2026-11-08",
+ "sources": "CA DOJ Law Enforcement Code Tables (oag.ca.gov, refreshed 2026-11-27) + CA Legislative Information bulk export (leginfo, refreshed 2026-11-27)",
+ "bootstrap": "extracted from OpenPC.original.html data block (generated 2026-11-08)",
+ "doj": {
+  "refreshed": "2026-11-27",
+  "files": [
+   "chsoff.csv",
+   "macrcode.csv"
+  ]
+ },
+ "leginfo": {
+  "refreshed": "2026-11-27",
+  "file": "pubinfo_2025.zip"
+ }
+}

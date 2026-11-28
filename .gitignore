@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Interrupted atomic writes from the pipeline tools
+*.tmp
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+
+# Downloads and derived reference text (about 1.4 GB) are ignored in openpc-pipeline/.gitignore
+
+# Reference screenshot of the original Crimefinder app (kept locally, not published)
+unnamed.png
