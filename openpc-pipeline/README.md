@@ -52,7 +52,8 @@ python3 tools/rebuild.py --check --strict
 
 The first writes the app. The second writes nothing and fails if the app is
 stale, a correction no longer fits its row, or a row disagrees with the
-list-statute clauses.
+list-statute clauses. GitHub Actions runs it and the tests on every push to
+`main` and every pull request (`.github/workflows/tests.yml`).
 
 ## Refreshing from the sources
 
