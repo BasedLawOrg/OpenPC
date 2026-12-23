@@ -298,7 +298,7 @@
    "superStrike": "N",
    "sexReg": "N",
    "notes": {
-    "general": "PC 12022.55: +5/6/10 years for intentionally and unlawfully discharging a firearm from a motor vehicle causing great bodily injury or death to a non-occupant. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
+    "general": "PC 12022.55: +5, 6 or 10 years when a person, with intent to inflict great bodily injury or death, inflicts great bodily injury or causes the death of someone other than an occupant of a motor vehicle, by discharging a firearm from a motor vehicle in a felony or attempted felony. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
    },
    "cats": [
     "Enhancements"
@@ -466,7 +466,7 @@
    "superStrike": "N",
    "sexReg": "N",
    "notes": {
-    "general": "PC 12022.8: +5 years for personally inflicting great bodily injury in commission of specified sex offenses (PC 261, 264.1, 286, 287, 288, 288.5, 289 or former 288a). PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
+    "general": "PC 12022.8: +5 years for each violation for inflicting great bodily injury (PC 12022.7) on the victim in: PC 220 involving a specified sexual offense; a violation or attempted violation of 261(a)(2), (3) or (6), former 262(a)(1), (2) or (4), 264.1, 288(b) or 289(a); or sodomy or oral copulation under 286, 287 or former 288a by force, violence, duress, menace, or fear of immediate and unlawful bodily injury. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
    },
    "cats": [
     "Enhancements"
@@ -494,7 +494,7 @@
    "superStrike": "N",
    "sexReg": "N",
    "notes": {
-    "general": "PC 12022.9(a): +5 years for personally inflicting injury on a pregnant woman that results in termination of the pregnancy, in commission of or attempted commission of a felony, with knowledge or reason to know that the woman is pregnant. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
+    "general": "PC 12022.9: +5 years when, during a felony or attempted felony, a person who knows or reasonably should know the victim is pregnant, with intent to inflict injury and without her consent, personally inflicts injury that terminates the pregnancy. The fact of the injury must be charged and admitted or found true. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
    },
    "cats": [
     "Enhancements"
@@ -818,7 +818,7 @@
    "superStrike": "N",
    "sexReg": "N",
    "notes": {
-    "general": "PC 667.9(a): +1 year for enumerated crimes (PC 220, 261, 264.1, 286, 287/former 288a, 288, 289, 368, 459, 460(a), robbery, carjacking, kidnapping) against a victim who is 65+, blind, deaf, developmentally disabled, paraplegic, quadriplegic, or under 14 — where defendant knew or should have known. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
+    "general": "PC 667.9(a): +1 year for each violation of a crime listed in 667.9(c) against a victim who is 65 or older, blind, deaf, developmentally disabled, paraplegic, quadriplegic, or under 14, where the defendant knew or reasonably should have known. The listed crimes are mayhem (PC 203, 205); kidnapping (207, 209, 209.5); robbery (211); carjacking (215); rape under 261(a)(2) or (6), or former 262(a)(1) or (4); rape or penetration in concert (264.1); sodomy under 286(c)(2), (c)(3) or (d); oral copulation under 287 or former 288a, (c)(2), (c)(3) or (d); penetration under 289(a); and first-degree burglary. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
    },
    "cats": [
     "Enhancements"
@@ -860,7 +860,35 @@
    "base": "667.10",
    "severity": "E",
    "wobbler": false,
-   "desc": "PRIOR 288: +5 YRS",
+   "desc": "PRIOR 289 + VULNERABLE VICTIM: +2 YRS",
+   "sentence": "+2 YRS",
+   "expMax": {
+    "y": 2,
+    "m": 0,
+    "d": 0
+   },
+   "pc1170h": false,
+   "strike": "N",
+   "serious": "N",
+   "violent": "N",
+   "superStrike": "N",
+   "sexReg": "N",
+   "notes": {
+    "general": "PC 667.10(a): +2 years for each violation when a defendant with a prior conviction under PC 289 commits PC 289 against a victim who is 65 or older, blind, deaf, developmentally disabled (PC 667.9(d)), paraplegic, quadriplegic, or under 14, and the defendant knew or reasonably should have known of the disability or condition. It must be alleged and admitted or found true. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
+   },
+   "cats": [
+    "Enhancements"
+   ],
+   "hasText": true
+  },
+  {
+   "id": "pc-enh-667_51_a",
+   "code": "PC",
+   "section": "667.51(a)",
+   "base": "667.51",
+   "severity": "E",
+   "wobbler": false,
+   "desc": "PRIOR SEX OFFENSE + 288/288.5: +5 YRS",
    "sentence": "+5 YRS",
    "expMax": {
     "y": 5,
@@ -874,7 +902,7 @@
    "superStrike": "N",
    "sexReg": "N",
    "notes": {
-    "general": "PC 667.10(a): +5 years for conviction of PC 288 by a defendant with a prior conviction for PC 288 or 288.5. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
+    "general": "PC 667.51(a): +5 years when a person convicted under PC 288 or 288.5 has a prior conviction for an offense in 667.51(b): PC 261, 264.1, 269, 285, 286, 287, 288, 288.5 or 289, former PC 262 or 288a, or an out-of-state offense with all the elements of one of these. With two or more such priors, 667.51(c) instead sets 15 years to life. PC 1385(c): the court shall dismiss an enhancement when that is in the furtherance of justice, unless an initiative statute prohibits dismissal. It must give great weight to proof of the listed mitigating circumstances, which weighs greatly in favor of dismissal unless dismissal would endanger public safety. They include: multiple enhancements alleged (all beyond one shall be dismissed); a possible sentence over 20 years; a current offense that isn't a violent felony; a prior conviction over five years old; mental illness or childhood trauma connected to the offense; the defendant's youth; discriminatory racial impact; an inoperable or unloaded firearm."
    },
    "cats": [
     "Enhancements"
