@@ -1,0 +1,270 @@
+id,code,section,desc,sentence_now,sentence_proposed,wobbler_now,wobbler_proposed,1170h_now,1170h_proposed,why
+bp-555,BP,2052,PRACT MEDICINE W/O CERT,1-180 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"BPC 2052(a): county jail up to one year, or PC 1170(h)."
+hs-2838,HS,12677,POSS FIREWORKS W/O PERMIT,1-180 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,yes,yes,HSC 12700(a): county jail up to one year.
+hs-2887,HS,12640(a),MFG DANG F/WORKS N/PERMIT,1-180 DA JAIL OR F,1-365 DA JAIL OR F,no,no,no,no,HSC 12700(a): county jail up to one year.
+hs-2888,HS,12678,UNL DISCH F/WORK:N/PERMIT,1-180 DA JAIL OR F,1-365 DA JAIL OR F,no,no,no,no,HSC 12700(a): county jail up to one year.
+lc-1374,LC,6425,VIO:CAUS EMP DETH/IMPRMNT,1-180 DA JAIL,1-365 DA JAIL,no,yes,no,no,"LAB 6425(a): county jail up to one year, or state prison for 16 months, 2 or 3 years."
+pc-3053,PC,171b(a)(1),POSS/ETC F/ARM: PUB BLDG,1-180 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 171b(a): county jail up to one year, or state prison."
+pc-3054,PC,171b(a)(3),POSS/ETC KNIFE: PUB BLDG,1-180 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 171b(a): county jail up to one year, or state prison."
+pc-2776,PC,298.1(a),FAIL TO PRVD DNA/PRINTS,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,PC 298.1(a): county jail up to one year.
+pc-199,PC,11414(a),HARAS CHILD:GUARDIANS EMP,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,PC 11414(a): county jail up to one year.
+pc-2556,PC,140(a),THRTN FORCE WIT OF CRIME,1-180 DA JAIL,1-365 DA JAIL,yes,yes,yes,yes,"PC 140(a): county jail up to one year, or PC 1170(h) for 2, 3 or 4 years."
+pc-2133,PC,289.6(a)(2),OFCR SEX W/CONF CONS ADLT,1-180 DA JAIL,1-365 DA JAIL,yes,yes,no,no,"PC 289.6(h): county jail up to one year, or state prison."
+pc-3255,PC,302(a),DISTURB RELIGIOUS MEETING,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,PC 302(a): county jail up to one year.
+pc-3687,PC,423.2(c),NONVIOL OBST:REP HLTH SVS,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,PC 423.3: county jail up to one year.
+pc-3688,PC,423.2(d),NONVIOL OBST:PLCE WORSHIP,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,PC 423.3: county jail up to one year.
+pc-1516,PC,628,PRACT MSSG THRPY W/O CERT,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,PC 628: county jail up to one year.
+pc-140,PC,242,BAT W/SERIOUS BODILY INJ,1-180 DA JAIL,1-365 DA JAIL,yes,yes,yes,yes,"PC 243(d), battery with serious bodily injury: county jail up to one year, or PC 1170(h)."
+bp-2386,BP,22972,FAIL DISPLAY REQ LICENSE,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,BPC 22981: county jail up to one year.
+bp-1633,BP,22974.3(a)(2),SEIZ UNSTMPD CIG -20 W/PR,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,BPC 22974.3(a)(2): county jail up to one year.
+bp-1420,BP,4935,ACUPUNCTURE W/O LICENSE,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,BPC 4935: county jail up to one year.
+bp-1371,BP,6126(a),UNAUTH ADV/PRACTICE LAW,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,BPC 6126(a): county jail up to one year.
+ci-823,CI,1798.56,RQST/OBTN RCD: FLS PRTNS,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,CIV 1798.56: county jail up to one year.
+ec-1735,EC,44810,WILLFULL INTERFER W/CLASS,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,EDC 44810: county jail up to one year.
+ec-1736,EC,44811,DISRUPT CLASSWORK/ETC,1-10 DA JAIL,1-365 DA JAIL,no,no,no,no,EDC 44811: county jail up to one year.
+el-3891,EL,18107.5(a)(1),KNWNLY/ETC PAY REG VOTE,1-180 DA JAIL,1-365 DA JAIL,yes,yes,yes,yes,"ELEC 18107.5(b): county jail up to one year, or PC 1170(h)."
+fg-4468,FG,10500(b),USE/POS PROHIB WPN:REFUGE,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,FGC 12002(b)(6) (section 10500): county jail up to one year.
+fg-4018,FG,10500(c),CATCH/ETC FISH/ETC:REFUGE,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,FGC 12002(b)(6) (section 10500): county jail up to one year.
+fg-4023,FG,10500(f),POS/ETC MARINE LIFE:RFUGE,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,FGC 12002(b)(6) (section 10500): county jail up to one year.
+fg-4112,FG,8670,USE NET TK SALMN CRQNZ BR,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,FGC 12002(b)(5) (first violation of 8670): county jail up to one year.
+fg-4073,FG,7370(a),POSSESS/SALE/ETC STURGEON,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,FGC 12006: county jail up to one year.
+fg-4117,FG,6400,PLC/ETC LIVE FSH W/O INSP,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,FGC 12007 (each violation of 6400): county jail up to one year.
+gc-3777,GC,6218.01(a)(1),POST INFO COMM VIOL REPRO,1-180 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,yes,yes,"GOV 6218.01(a)(2): county jail up to one year, or PC 1170(h)."
+hs-3574,HS,110585(c),CONCEAL DAMAGE/ETC:FOOD,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,HSC 111825(a): county jail up to one year.
+hs-3575,HS,110620,MFG/SELL/ETC ADLTRTD FOOD,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,HSC 111825(a): county jail up to one year.
+hs-1555,HS,112895(a),MFG/ETC IMIT OLIVE OIL,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,HSC 112935: county jail up to one year.
+hs-4200,HS,1390,WILFUL VIOL OF KNOX-KEENE,1-180 DA JAIL,1-365 DA JAIL,yes,yes,yes,yes,"HSC 1390(a): county jail up to one year, or PC 1170(h)."
+ic-613,IC,1633,ACT AS INS AGENT W/O LIC,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,INS 1633: county jail up to one year.
+ic-1421,IC,780,MISREP INSURANCE POLICIES,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,INS 782: county jail up to one year.
+lc-1321,LC,3700.5,FAIL SECURE COMP PAYMENT,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,LAB 3700.5: county jail up to one year.
+sh-1660,SH,27174.2,CLIMB/TRESPASS BRIDGE/ETC,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,SHC 27174.2: county jail up to one year.
+vc-816,VC,14610.1(a),MFG/SEL ID SIMILAR TO CDL,1-180 DA JAIL,1-365 DA JAIL,no,no,no,no,"VEH 14610.1(b)(2): county jail up to one year, at the court's discretion."
+vc-825,VC,13004.1(a),MFG/ETC PROHIBITED ID,FINE,1-365 DA JAIL OR F,no,no,no,no,"VEH 13004.1(b)(2): county jail up to one year, at the court's discretion."
+pc-1279,PC,484i(b),ALTER/ETC CARD ACCNT INFO,1-180 DA JAIL,1-365 DA JAIL,yes,yes,yes,yes,"PC 484i(b) makes this forgery; PC 473(a): county jail up to one year, or PC 1170(h)."
+pc-2674,PC,4532(c),INMATE 1170.05 ESCAPE,1-180 DA JAIL,90-365 DA JAIL,no,no,no,no,PC 4532(d)(2): a misdemeanor under this section carries at least 90 days and up to one year.
+pc-3236,PC,414,LEAVE STATE TO PRIZEFIGHT,1-180 DA JAIL,30-365 DA JAIL,no,no,no,no,PC 412 (applied by 414): 30 days to one year.
+el-3805,EL,2266(a),UNAUTH DISCL DMV INFO,FINE,1-365 DA JAIL OR F,no,no,no,no,ELEC 2266(a): county jail up to one year.
+el-3821,EL,18108.1(b),RCV MNY ASST REG VT PRIOR,FINE,1-365 DA JAIL OR F,no,no,no,no,ELEC 18108.1(b): county jail up to one year.
+el-3819,EL,18108(a),RCV MNY ASST OTHER REG VT,FINE,1-365 DA JAIL OR F,no,no,no,no,"ELEC 18108(a): up to six months, or up to one year if willful. Shown the same way as 18108.5(a)."
+el-3926,EL,18614,FILE INIT/ETC W/FALSE SIG,FINE,1-365 DA JAIL OR F,yes,yes,yes,yes,"ELEC 18614: county jail up to one year, or PC 1170(h)."
+fg-5078,FG,3511,PROTECTD BIRD/ETC NO PERM,,1-365 DA JAIL,no,no,no,no,The row is blank. FGC 12008(b) (section 3511): county jail up to one year.
+bp-606,BP,6787(b),FILE FALSE CERT OF REG,1-90 DA JAIL,1-180 DA JAIL,no,no,no,no,"BPC 6787: a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in 6788 covers only disaster-repair work."
+bp-607,BP,6787(h),FLSE USE:ENG/ETC TITL/ETC,1-90 DA JAIL,1-180 DA JAIL,no,no,no,no,"BPC 6787: a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in 6788 covers only disaster-repair work."
+pc-2719,PC,13304,UNAUTH PRSN POSS RECORD,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 13304: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+pc-875,PC,155.5(a),SELL/ETC PROP AVOID RESTN,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 155.5(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+pc-3192,PC,18205(a),POSS F/A W/GUN RESTR ORD,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 18205(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+pc-3046,PC,30342,SELL 500+ AMMO W/I 30DAY,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 30342(e): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+pc-2812,PC,70.5,COMIS ACPT FEE PERF MARRG,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 70.5: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+pc-2153,PC,289.6(a)(1),EMP/ETC SX CONF CONS ADLT,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 289.6(g): this subdivision is a misdemeanor only, with the PC 19 term of up to six months."
+pc-3273,PC,148.5(f),FLS RPT F/A LOST:LE EMP,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 148.5(f) applies the section to lost or stolen firearm reports: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+pc-2230,PC,273a(b),CHILD ABUSE W/O GBI/DTH,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 273a(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+pc-2459,PC,538d(a),WEAR/ETC ID/ETC:IMPERS PO,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 538d(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term is for badges, in (b)."
+pc-2510,PC,538e(a),IMPERSONATE FIREMAN,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 538e(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term is for badges, in (b)."
+pc-1744,PC,626.10(i),POS LLWPN/ETC:COLLEGE/UNV,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 626.10(i): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+hs-3617,HS,7103(a),FAL PRFORM INTERMNT DUTIE,1-365 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"HSC 7103(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in (b) is for licensees."
+pc-3199,PC,27530(a),SELL/ETC F/ARM W/O SRL NM,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 27590(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. Section 27530 is not on the one-year list in (c)."
+rt-1550,RT,34016(e),VIOLATION MARIJUANA TAX,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"RTC 34016(e): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in (b) is for refusing an inspection."
+pc-972,PC,550(a)(6),PRSNT FLS HLTH CLM -$950,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"PC 550(c)(2)(B): $950 or less is up to six months. The row says ""-$950""."
+hn-1149,HN,571(a),TAKE GOODS STRANDED VESEL,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,HNC 571: up to six months.
+pu-2749,PU,21646,ENDANGER AIRBORN AIRCRAFT,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,PUC 21019: up to six months.
+fg-5085,FG,4753,BEAR:TAGS/POSS VIOL,1-365 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,FGC 12002(a): up to six months.
+fg-5084,FG,3503.5,BIRD-PREY/EGG/ETC:POS/ETC,1-365 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,FGC 12002(c) (section 3503.5): up to six months. FGC 12010 sets a higher term for some listed birds.
+fg-4085,FG,5517(a)(1),TAKE WHITE SHARK,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+fg-4086,FG,5517(a)(2),USE BAIT ATTRACT WHT SHRK,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+fg-4087,FG,5517(a)(3),PLC BAIT WHT SHRK PRESENT,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+fg-4088,FG,5517(a)(4),PLC BT WHT SHRK TO VIEW,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+hs-3589,HS,11107.1(a)(2),SELL CHEM:BUYER NO ID/ETC,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,HSC 11107.1(c)(1): a first violation is a plain misdemeanor (up to six months).
+hs-3585,HS,121705,HIDE INFO:RABIES EXPOSURE,1-365 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"HSC 121705: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+lc-1388,LC,1175(a),EMPLR NOT GIV PAY/ETC INF,30-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"LAB 1175: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+lc-1323,LC,1175(d),EMPLOYER NOT KEEP EMP REC,30-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"LAB 1175: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+vc-3364,VC,34506(a),FAIL COMPL:DRIVE HOUR/ETC,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,VEH 34506 and 42002: up to six months.
+vc-3473,VC,14602.7(f)(4),RLS IMPOUND VEH VIOL REQ,1-5 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 14602.7(f)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+vc-3474,VC,14602.8(g)(4),RLS IMPOUND VEH VIOL REQ,1-5 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 14602.8(g)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+vc-3475,VC,14610.7,ASST OBT CDL UNAUTH,1-5 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 14610.7: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+vc-2603,VC,2801,FAIL OBEY FIRE DEPT PERSN,1-5 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,VEH 40000.7 and 42002: up to six months.
+vc-4242,VC,31303(d),TRNSP HZRD WST LFT UNATND,1-60 DA JAIL,1-180 DA JAIL,no,no,no,no,VEH 42002: up to six months.
+vc-4243,VC,31303(e),TRNSP HZRD WST FL SFTY PL,1-60 DA JAIL,1-180 DA JAIL,no,no,no,no,VEH 42002: up to six months.
+vc-803,VC,13004(a),DISP/ETC FAKE/ETC ID CARD,5-180 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 40000.11(h) and 42002: up to six months, with no minimum."
+vc-804,VC,13004(b),LEND/ALLOW USE OF ID CARD,5-180 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 40000.11(h) and 42002: up to six months, with no minimum."
+vc-805,VC,13004(c),DISPLA/ETC UNAUTH ID CARD,5-180 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 40000.11(h) and 42002: up to six months, with no minimum."
+vc-806,VC,13004(d),PERMIT UNLAWF USE ID CARD,5-180 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 40000.11(h) and 42002: up to six months, with no minimum."
+vc-807,VC,13004(e),UNLAWFUL USE/ETC:ID CARD,5-180 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 40000.11(h) and 42002: up to six months, with no minimum."
+vc-808,VC,13004(f),DUP/POSS/ETC ID/FAKE ID,5-180 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 40000.11(h) and 42002: up to six months, with no minimum."
+vc-809,VC,13004(g),ALTER ID CARD W/O AUTHRTY,5-180 DA JAIL OR F,1-180 DA JAIL OR F,no,no,no,no,"VEH 40000.11(h) and 42002: up to six months, with no minimum."
+wi-2668,WI,871(d),MNR REMOVE ELECT MONITOR,1-365 DA JAIL,1-180 DA JAIL,no,no,no,no,"WIC 871(d): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term is in (a) and (c)."
+pr-5046,PR,4423,BURN W/O PERMIT,,1-180 DA JAIL,no,no,no,no,The row is blank. PRC 4021: a misdemeanor with no stated term (PC 19).
+bp-4383,BP,24046,FAIL POST LIC CONSP PLACE,FINE,1-180 DA JAIL OR F,no,no,no,no,BPC 25617: up to six months.
+bp-1436,BP,25177,SELL REFILL DISTD SPIRITS,FINE,1-180 DA JAIL OR F,no,no,no,no,BPC 25617: up to six months.
+bp-621,BP,7027.1(a),ADV AS CONTRACTOR W/O LIC,FINE,1-180 DA JAIL OR F,no,no,no,no,"BPC 7027.1: a misdemeanor with no stated term, so PC 19 applies: up to six months. The $700-$1,000 fine is in addition."
+ci-765,CI,3070(b),OBT POSS VEH/ETC FRD/ETC,FINE,1-180 DA JAIL OR F,no,no,no,no,"CIV 3070(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+rt-1443,RT,30149,DISTRIBUTOR W/OUT LICENSE,FINE,1-180 DA JAIL OR F,no,no,no,no,"RTC 30149: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+vc-3359,VC,31401(b),OPR FARM LABR VEH:NO CERT,FINE,1-180 DA JAIL OR F,no,no,no,no,"VEH 31404: a misdemeanor with no stated term, so PC 19 applies: up to six months. The $1,000 fine is in addition."
+vc-1304,VC,11700,UNAUTH DEALER/ETC:W/O LIC,FINE,1-180 DA JAIL OR F,no,no,no,no,VEH 40000.11(a) and 42002: up to six months.
+el-3820,EL,18108.1(a),RCV MNY ASST REG VT MSREP,FINE,1-180 DA JAIL OR F,no,no,no,no,ELEC 18108.1(a): up to six months.
+el-3804,EL,2159(b),MISREP ASST OTHR REG VOTE,FINE,1-180 DA JAIL OR F,no,no,no,no,ELEC 18108.1(a): up to six months.
+el-3815,EL,18104,REF RETURN AFFID REGSTRTN,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18104: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3816,EL,18105,UNLAW VOTER REGIS CARD,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18105: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3824,EL,18109(a),UNLAW USE VOTER REG INFO,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18109(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3825,EL,18109(b),UNAUTH POSS VTR REG INFO,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18109(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3833,EL,18202,CAND FL FL NOMIN PRPR TM,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18202: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3838,EL,18301,PRINT/DUP UNLAW SIM BALOT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18301: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-869,EL,18302(a),MAIL VOTE LIT W/PREC INFO,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18302(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3773,EL,18302(b)(1),DIST VOTE LIT W/INCOR LOC,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18302(b)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3774,EL,18302(b)(2),DIST FLS INFO QUAL VOTE,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18302(b)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3775,EL,18302(b)(3),DIST FLS INFO QUAL VT ML,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18302(b)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3776,EL,18302(b)(4),DIST FLS INFO DT/TM VOTE,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18302(b)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3839,EL,18304(a),USE REPRO SEAL CAMPGN LIT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18304(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3844,EL,18350(a)(1),MISLEAD VTR ASSM INCUMBNT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18350(a)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3845,EL,18350(a)(2),MISLEAD VTR ASSM PUB OFCR,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18350(a)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3778,EL,18370(a)(1),CIRCULATE PET 100 FT POLL,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18370(a)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3779,EL,18370(a)(2),SOLICIT VOTE 100 FT POLL,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18370(a)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3780,EL,18370(a)(3),PLC QUAL SIGN 100 FT POLL,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18370(a)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3781,EL,18370(a)(4),ELECTNR 319.5 100 FT POLL,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18370(a)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3782,EL,18370(c)(1),SOLCT VOTE IN LINE/VCNTY,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18370(c)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3783,EL,18370(c)(2),SPEAK VTR MARK BLLT IN LN,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18370(c)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3784,EL,18370(c)(3),ELECTNR INFO VTR IN LINE,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18370(c)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3846,EL,18371(a),SOLCT VOTE IN RESID VOTER,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18371(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3847,EL,18380(a)(1),RMV/DEST VT BOOTH SUPPLYS,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18380(a)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3848,EL,18380(a)(2),RMV/ETC INSTRUCTION CARDS,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18380(a)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3849,EL,18380(a)(3),RMV/ETC VOTER LIST FLSFY,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18380(a)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3850,EL,18380(a)(4),RMV/ETC VOTE LOCATION SGN,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18380(a)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3851,EL,18390,ST OFCR USE PUB REC VOTNG,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18390: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3854,EL,18401,PRINT/ETC NONCNFRM BALLOT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18401: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3803,EL,18560.1(a),VOTE DIFF STATE SAME DAY,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18560.1(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3879,EL,18562(a),BRD MBR ATT FIND NM BALLT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18562(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3880,EL,18562(b),BRD MBR OPEN FOLDED BALLT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18562(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3881,EL,18562(c),BRD MBR MARK FOLDED BALLT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18562(c): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3882,EL,18562.5(b)(1),ATT ID BALLT CHOICE VOTER,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18562.5(b)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3883,EL,18562.5(b)(2),OPEN MAIL BALLOT TO ID,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18562.5(b)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3884,EL,18562.5(b)(3),MARK BALLOT ATT ID CHOICE,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18562.5(b)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3885,EL,18563,DISCL CAND NM CORRUPT VOT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18563: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3908,EL,18570(a),RMV/ETC POSTED RSLT VOTE,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18570(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3909,EL,18570(b),DELAY DLVRY COPY RSLT VOT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18570(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3910,EL,18571,COUNTING BRD REF OBEY ORD,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18571: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3913,EL,18574,REF SWORN IN/ANSWR RIGHT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18574: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3918,EL,18600(a),CIRCUL PETITION FLS STMNT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18600(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3919,EL,18600(b),CIRCUL FLS STMNT EFCT PET,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18600(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3920,EL,18600(c),FLS STMNT PAID SIG VOLNTR,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18600(c): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3921,EL,18601,REF SIGNER READ PETITION,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18601: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3922,EL,18602,OBSCURE SUMMARY OF MEASUR,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18602: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3924,EL,18610,SOLCT CIRCLR/FLS FORG SIG,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18610: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3925,EL,18612,SIGN MORE THAN ONCE INIT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18612: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3937,EL,18650,UNLAW USE INIT SIGNATURES,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18650: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+el-3942,EL,18670,FILE PET TO DEFEAT INIT,FINE,1-180 DA JAIL OR F,no,no,no,no,"ELEC 18670: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+vc-4344,VC,34620(a),OPR COMERCL VEH:NO MCP,1-180 DA JAIL OR F,1-90 DA JAIL OR F,no,no,no,no,VEH 34661: up to three months.
+vc-4303,VC,34620(b),VIOL MOTOR CARRIER PERMIT,1-180 DA JAIL OR F,1-90 DA JAIL OR F,no,no,no,no,VEH 34661: up to three months.
+vc-4345,VC,34620(c)(1),TOW VEH W/O MCP,1-180 DA JAIL,1-90 DA JAIL,no,no,no,no,VEH 34661: up to three months.
+vc-4346,VC,34620(c)(2),RELEASE VEH TOW W/O MCP,1-180 DA JAIL,1-90 DA JAIL,no,no,no,no,VEH 34661: up to three months.
+vc-4304,VC,34623(h),OPR VEH WHILE MCP SUSP,1-180 DA JAIL OR F,1-90 DA JAIL OR F,no,no,no,no,VEH 34661: up to three months.
+vc-4305,VC,34623(i)(1),ALLOW OPR UNSAFE VEH,1-180 DA JAIL OR F,1-90 DA JAIL OR F,no,no,no,no,VEH 34661: up to three months.
+vc-4306,VC,34623(i)(2),UTILIZE SUSP VEH FL MAINT,1-180 DA JAIL OR F,1-90 DA JAIL OR F,no,no,no,no,VEH 34661: up to three months.
+vc-4307,VC,34683(a),VIOL PRVT CRRIER PASS REG,1-180 DA JAIL OR F,1-90 DA JAIL OR F,no,no,no,no,VEH 34690: up to three months.
+vc-4319,VC,38301.3,DRV VEH FED/ST WILDERNESS,1-180 DA JAIL,1-90 DA JAIL,no,no,no,no,VEH 38301.3(c): up to 90 days (third offense; earlier ones are infractions).
+vc-4320,VC,38301.5,VIOL LOCAL ORD 38301,1-180 DA JAIL,1-90 DA JAIL,no,no,no,no,VEH 38301.5(c): up to 90 days (third offense; earlier ones are infractions).
+hs-3641,HS,18020.5(a),VIOL MANUF HOUSING ACT,1-60 DA JAIL,1-30 DA JAIL,no,no,no,no,HSC 18020.5(a): up to 30 days.
+hn-3303,HN,654.5,THROW OBJECT AT OCCU/VSL,30 DA JAIL OR F,1-30 DA JAIL OR F,no,no,no,no,HNC 654.5: up to 30 days on a first conviction.
+vc-3410,VC,2468(a),RENDERER FL KEEP RECORDS,1-180 DA JAIL OR F,1-30 DA JAIL OR F,no,no,no,no,VEH 2468(c)(1): up to 30 days on a first offense (six months from the third).
+vc-3411,VC,2468(b),REFUSE EXH/DESTROY RECORD,1-180 DA JAIL OR F,1-30 DA JAIL OR F,no,no,no,no,VEH 2468(c)(1): up to 30 days on a first offense (six months from the third).
+vc-3328,VC,14601.3(a),HABITUAL TRAFFIC OFFENDER,1-180 DA JAIL OR F,30 DA JAIL AND F,no,no,no,no,VEH 14601.3(e)(1): 30 days on a first conviction (180 on a repeat).
+vc-4341,VC,23109.1(a),ILLEGAL SPEED CONTEST:INJ,1-90 DA JAIL,30-180 DA JAIL,yes,yes,yes,yes,"VEH 23109.1(a): 30 days to six months, or PC 1170(h)."
+fa-3642,FA,32907,SELL/ETC INSANITARY MILK,1-180 DA JAIL,10-90 DA JAIL,no,no,no,no,FAC 35281: 10 to 90 days.
+fa-3643,FA,35011(a),DEAL/ETC IN MILK W/O LIC,1-180 DA JAIL,10-90 DA JAIL,no,no,no,no,FAC 35281: 10 to 90 days.
+fa-3644,FA,35011(b),MFG/ETC IMIT MILK W/O LIC,1-180 DA JAIL,10-90 DA JAIL,no,no,no,no,FAC 35281: 10 to 90 days.
+bp-1489,BP,2556,UNLAW SRVS/OPTOMTRY TRTMT,1-365 DA JAIL,10-365 DA JAIL,no,no,no,no,BPC 2558: 10 days to one year.
+bp-1569,BP,2558.2,WLFL DISRGRD OPTICIAN REG,1-180 DA JAIL,10-365 DA JAIL,no,no,no,no,BPC 2558: 10 days to one year.
+bp-3561,BP,2795(a),PRACTICE NURSING W/O LIC,1-365 DA JAIL,10-365 DA JAIL,no,no,no,no,BPC 2799: 10 days to one year.
+bp-3551,BP,2795(b),USE NURS TITLE/ETC:NO LIC,1-365 DA JAIL,10-365 DA JAIL,no,no,no,no,BPC 2799: 10 days to one year.
+bp-1422,BP,3040,PRACTICE OPTOMETRY:NO REG,1-365 DA JAIL OR F,10-365 DA JAIL OR F,no,no,no,no,BPC 3120: 10 days to one year.
+bp-612,BP,2054,ADV AS DR W/O VALID CERT,1-180 DA JAIL,60-180 DA JAIL,no,no,no,no,BPC 2315(a): 60 to 180 days.
+bp-1920,BP,2242.1(a),PRESC DANG DRUG:INTERNET,30-180 DA JAIL,60-180 DA JAIL,no,no,no,no,BPC 2315(a): 60 to 180 days.
+bp-1572,BP,2228.5(a),DENY MED PATIENT THC USE,1-180 DA JAIL,60-180 DA JAIL,no,no,no,no,BPC 2315(a): 60 to 180 days.
+hs-1970,HS,11104(c),REC/ETC WIT EVADE RPT REQ,1-180 DA JAIL,15-180 DA JAIL,no,no,no,no,"HSC 11374, the Division 10 default: 15 to 180 days."
+hs-1929,HS,11104.5,POSS ARTICLS:MFG CNTL SUB,1-180 DA JAIL,15-180 DA JAIL,no,no,no,no,"HSC 11374, the Division 10 default: 15 to 180 days."
+hs-1889,HS,11190,FAIL KEEP CNTL SUB RECORD,1-180 DA JAIL,15-180 DA JAIL,no,no,no,no,"HSC 11374, the Division 10 default: 15 to 180 days."
+hs-1989,HS,11362.77(a),QUAL PATNT POS 8+ OZ MARJ,1-180 DA JAIL,15-180 DA JAIL,no,no,no,no,"HSC 11374, the Division 10 default: 15 to 180 days."
+hs-1964,HS,11473.5,OFCL NOT DSTROY C/SUB/ETC,1-180 DA JAIL,15-180 DA JAIL,no,no,no,no,"HSC 11374, the Division 10 default: 15 to 180 days."
+hs-1922,HS,11106(j),SEL/ETC CNTL SUB W/O PERM,1-180 DA JAIL,15-180 DA JAIL,yes,yes,no,no,"HSC 11374, the Division 10 default: 15 to 180 days."
+hs-1938,HS,11207,UNAUTH FIL/ETC C/SUB PRSC,30-180 DA JAIL,15-180 DA JAIL,no,no,no,no,HSC 11374: 15 to 180 days.
+hs-1879,HS,11550(a),UNDER INFLUENCE CNTL SUB,90-365 DA JAIL,1-365 DA JAIL,no,no,no,no,HSC 11550(a): not more than one year. The 90-day minimum is gone.
+hs-5783,HS,11550,UNDER INFLUENCE CNTL SUB,90-365 DA JAIL,1-365 DA JAIL,no,no,no,no,HSC 11550(a): not more than one year. The 90-day minimum is gone.
+vc-3297,VC,14601(a),DRIV:SUSP/ETC LIC:RECKLES,1-180 DA JAIL OR F,5-180 DA JAIL OR F,no,no,no,no,VEH 14601(b)(1): five days to six months.
+vc-3326,VC,14601.2(b),DRIVE:RESTRICTED LIC:DUI,1-180 DA JAIL OR F,10-180 DA JAIL OR F,no,no,no,no,VEH 14601.2(d)(1): 10 days to six months.
+vc-3421,VC,2800.3(a),EVADE PO:CAUSE SBI,10-365 DA JAIL,1-365 DA JAIL,yes,yes,no,no,"VEH 2800.3(a): up to one year, with no minimum jail term."
+lc-1524,LC,1308.8(a),INFNT -1 MO ENTRTNMNT IND,FINE,1-60 DA JAIL OR F,no,no,no,no,LAB 1308.8(b): up to 60 days.
+el-3896,EL,18568(a),AID DESTRY POLL/OFCL BALT,FINE,1-180 DA JAIL,yes,yes,yes,no,"ELEC 18569 (aiding): county jail for six months, or state prison for 16 months, 2 or 3 years. No fine."
+el-3898,EL,18568(b),AID UNLAW PLACE/TK BALLOT,FINE,1-180 DA JAIL,yes,yes,yes,no,"ELEC 18569 (aiding): county jail for six months, or state prison for 16 months, 2 or 3 years. No fine."
+rt-1549,RT,34016(d),FALSE TAX REPRT/MARIJ LIC,1-10 DA JAIL,FINE,no,no,no,no,RTC 34016(d): a fine only.
+vc-2413,VC,21200.5,RIDE BIKE UNDER INFLUENCE,1-180 DA JAIL OR F,FINE,no,no,no,no,"VEH 21200.5: a fine of up to $250, no jail."
+vc-3384,VC,23112.5(a),HAZ MAT SPILL:NOTIFIY CHP,1-180 DA JAIL OR F,FINE,no,no,no,no,"VEH 23112.5(b): a mandatory fine, no jail."
+vc-4289,VC,34501.3(a)(2),REQ DRVR EXCEED MAX HRS,1-180 DA JAIL OR F,FINE,no,no,no,no,VEH 34501.3(c): a fine only for (a)(2).
+vc-3353,VC,38320(a),LITTERBUGGING FROM VEH,1-180 DA JAIL OR F,FINE,no,no,no,no,VEH 38320(c): a fine only.
+vc-4323,VC,40001(d),EMPL ALW DRVR OPR IN VIOL,1-180 DA JAIL,FINE,no,no,no,no,"VEH 40001(d): a fine of up to $10,000 only."
+bp-1589,BP,7737.1(a)(1),FL NTFY TRNSF/ETC PRENEED,1-180 DA JAIL,1-180 DA JAIL,no,yes,no,yes,"BPC 7739: county jail up to six months, or PC 1170(h)."
+bp-1590,BP,7737.1(a)(3),FL NOTIFY BUREAU TRANSFER,1-180 DA JAIL,1-180 DA JAIL,no,yes,no,yes,"BPC 7739: county jail up to six months, or PC 1170(h)."
+bp-1591,BP,7737.1(a)(4)(A),FL PRVD TRANSFER NOTICE,1-180 DA JAIL,1-180 DA JAIL,no,yes,no,yes,"BPC 7739: county jail up to six months, or PC 1170(h)."
+bp-1592,BP,7737.1(a)(4)(B),FL RETAIN TRANSFER NTC,1-180 DA JAIL,1-180 DA JAIL,no,yes,no,yes,"BPC 7739: county jail up to six months, or PC 1170(h)."
+bp-1593,BP,7737.1(b)(1),FLR NOTIFY CEASE BUSINESS,1-180 DA JAIL,1-180 DA JAIL,no,yes,no,yes,"BPC 7739: county jail up to six months, or PC 1170(h)."
+bp-1973,BP,4324(a),FORGE/ETC PRESCRIPTIONS,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"BPC 4324(a): county jail up to one year, or PC 1170(h)."
+ic-819,IC,11880(a),FRAUD OBT INS:REDUCE RATE,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"INS 11880(a): county jail up to one year, or PC 1170(h)."
+pc-2760,PC,1320.5,FTA AFTER BAIL ON FELONY,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 1320.5: county jail up to one year, or PC 1170(h)."
+pc-2631,PC,139(a),FEL THRTN FRC/ETC:WIT/ETC,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 139(a): county jail up to one year, or PC 1170(h)."
+pc-2613,PC,148(b),TAKE PO/ETC WPN:NON-F/ARM,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 148(b): county jail up to one year, or PC 1170(h)."
+pc-3265,PC,148.1(a),FALSE BOMB/ETC RPT:PO/ETC,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 148.1(a): county jail up to one year, or PC 1170(h)."
+pc-2529,PC,182(a)(2),CONSP: FALSE INDICTMENT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 182(a): county jail up to one year, or PC 1170(h)."
+pc-2530,PC,182(a)(3),CONSP: FLS MAINTAIN SUIT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 182(a): county jail up to one year, or PC 1170(h)."
+pc-2531,PC,182(a)(5),CONSP: INJUROIUS TO PUB,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 182(a): county jail up to one year, or PC 1170(h)."
+pc-4134,PC,186.28(a),SELL/ETC F/ARM:GANG ACTIV,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 186.28(a): county jail up to one year, or PC 1170(h)."
+pc-141,PC,243(d),BATERY:SERIOUS BODILY INJ,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 243(d): county jail up to one year, or PC 1170(h)."
+pc-175,PC,243.15,BATTERY NOINMATE BY INMT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 243.15: county jail up to one year, or PC 1170(h)."
+pc-146,PC,247.5,DISCH LASER:OCC AIRCRAFT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 247.5: county jail up to one year, or PC 1170(h)."
+pc-2033,PC,261.5(d),SEX W/MINOR -16:PERP 21+,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 261.5(d): county jail up to one year, or PC 1170(h)."
+pc-2222,PC,271,DSRT W/INT TO ABANDON -14,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 271: county jail up to one year, or PC 1170(h)."
+pc-2217,PC,271a,ABANDON CHILD UNDER 14YRS,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 271a: county jail up to one year, or PC 1170(h)."
+pc-3091,PC,28250(a)(1),FURN FICT INFO F/ARM REG,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 28250(a): county jail up to one year, or PC 1170(h)."
+pc-3045,PC,28250(a)(2),KNW FURN INCORR INFO REG,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 28250(a): county jail up to one year, or PC 1170(h)."
+pc-3092,PC,28250(a)(3),OMIT REQ INFO F/ARM REG,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 28250(a): county jail up to one year, or PC 1170(h)."
+pc-3534,PC,374.8(b),DUMP HAZRD:ROAD/WATER/ETC,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 374.8(b): county jail up to one year, or PC 1170(h)."
+pc-479,PC,470b,POSS DL/ID COMMIT FORGERY,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 470b: county jail up to one year, or PC 1170(h)."
+pc-481,PC,474,SEND FORGED TELE MSG DFRD,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 474: county jail up to one year, or PC 1170(h)."
+pc-1275,PC,484i(c),MAKE/ETC EQUIP:FAKE CARD,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 484i(c): county jail up to one year, or PC 1170(h)."
+pc-371,PC,499c(c),THEFT TRADE SECRETS:BRIBE,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 499c(c): county jail up to one year, or PC 1170(h)."
+pc-2460,PC,530.5(a),OBT CREDIT/ETC:OTHER'S ID,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 530.5(a): county jail up to one year, or PC 1170(h)."
+pc-902,PC,538.5,FRDLNT USE TV TRANS INFO,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 538.5: county jail up to one year, or PC 1170(h)."
+pc-903,PC,549,SLCIT BUS W/FLS INS CLAIM,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 549: county jail up to one year, or PC 1170(h)."
+pc-1208,PC,591,DAMAGE/USE/ETC POWER LINE,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 591: county jail up to one year, or PC 1170(h)."
+pc-4393,PC,601(a),TRESPS:RES/ETC:SBI THREAT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 601: county jail up to one year, or PC 1170(h)."
+pc-1681,PC,601(a)(1),TRESPASS RESDNC THRTN SBI,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 601: county jail up to one year, or PC 1170(h)."
+pc-1682,PC,601(a)(2),TRESP WORKPLACE THRTN SBI,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 601: county jail up to one year, or PC 1170(h)."
+pc-3742,PC,637,DISCL TELE MSSG W/O CNSNT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 637: county jail up to one year, or PC 1170(h)."
+pc-3731,PC,637.1,OPEN ANOTHERS TELE MESSAG,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 637.1 and 637: county jail up to one year, or PC 1170(h)."
+pc-2753,PC,95.1,THRTN JUROR AFTER VERDICT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 95.1: county jail up to one year, or PC 1170(h)."
+pc-223,PC,76(a),THREATEN PUB OFFICIAL,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 76(a)(1): county jail up to one year, or PC 1170(h)."
+pc-3679,PC,422.6(a),VIO CIVIL RGHTS:FRCE/THRT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 422.6(c): county jail up to one year, or PC 1170(h)."
+pc-3678,PC,422.6(b),DAMAGE PROP:VIO CIVL RGHT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 422.6(c): county jail up to one year, or PC 1170(h)."
+pc-1757,PC,626.9(b),POSSESS F/ARM IN SCHL ZN,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 626.9(f)(2)(B): county jail up to one year, or PC 1170(h)."
+vc-3440,VC,10803(b),POSS VEH W/ALTERED ID NUM,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"VEH 10803(b): county jail up to one year, or PC 1170(h)."
+vc-421,VC,10851(a),TAKE VEH W/O OWNER CONSNT,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"VEH 10851(a): county jail up to one year, or PC 1170(h)."
+wi-3766,WI,1001.5(a),POSS/ETC C/SUB/ETC:CYA,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"WIC 1001.5(a): county jail up to one year, or PC 1170(h)."
+wi-3767,WI,871.5(a),BRNG/ETC CNT SUB:JUV HALL,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"WIC 871.5: county jail up to one year, or PC 1170(h)."
+hs-3605,HS,25189.7(a),BURN HAZ WASTE W/OUT PERM,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"HSC 25189.7(b): county jail up to one year, or PC 1170(h)."
+vc-3436,VC,10752(b),SELL/ETC GOVT/ETC ID DFRD,90-365 DA JAIL OR F,90-365 DA JAIL OR F,no,yes,no,yes,"VEH 10752(c): county jail for 90 days to one year, or PC 1170(h)."
+pc-3038,PC,171b(a)(2),POSS DEADLY WPN:PUB BLDG,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 171b(a): county jail up to one year, or state prison."
+pc-2880,PC,171b(a)(5),POS/ETC TAZER/STUNGUN:BLD,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 171b(a): county jail up to one year, or state prison."
+hs-1985,HS,11391,TRS/ETC SPR/MSH/ETC C/SUB,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"HSC 11391: county jail up to one year, or state prison."
+pc-2665,PC,1370.5(a),ESC:MENTAL HEALTH FACILTY,NOT EXC 1 YR OR J,NOT EXC 1 YR OR J,no,yes,no,no,"PC 1370.5(a): county jail up to one year, or state prison."
+pc-1518,PC,14166(a),VIOL MONETARY TRANSACTION,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 14166: county jail up to one year, or state prison."
+pc-113,PC,219.2,THROW/ETC OBJECT AT TRAIN,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 219.2: county jail up to one year, or state prison."
+pc-178,PC,245.5(c),ASSLT SCHL EMP W/STUN GUN,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 245.5(c): county jail up to one year, or state prison."
+pc-2093,PC,286(b)(1),SODOMY W/PERSON UNDER 18,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 286(b)(1): county jail up to one year, or state prison."
+pc-2095,PC,289(c),SEX PEN:NO CNSENT:MENTAL,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 289(c): county jail up to one year, or state prison."
+pc-2170,PC,311.4(a),USE/ETC MNR:OBSCENE MATER,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 311.4(a): county jail up to one year, or state prison."
+pc-2303,PC,337i,TRANSMIT HORSERACE RESLTS,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 337i: county jail up to one year, or state prison."
+pc-247,PC,452(a),UNLAW CAUSE FIRE W/GBI,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 452(a): county jail up to one year, or state prison."
+pc-2675,PC,4536(a),MDSO ESCAPE:MNTL HLTH FAC,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 4536(a): county jail up to one year, or state prison."
+pc-2670,PC,4532(a)(1),ESC JAIL/ETC:MIS W/O FRCE,NOT EXC 1 YR OR J,NOT EXC 1 YR OR J,no,yes,no,no,"PC 4532(a)(1): county jail up to one year, or state prison."
+pc-482,PC,481.1(a),CNTRFEIT FARE/MEDIA TRNSP,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 481.1(a): county jail up to one year, or state prison."
+pc-3726,PC,632.6(a),INTRCPT/ETC CRDLSS COMMUN,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 632.6(a): county jail up to one year, or state prison."
+pc-2878,PC,417(c),EXHIB/ETC F/ARM:PO PRESNT,270-365 DA JAIL,270-365 DA JAIL,no,yes,no,no,"PC 417(c): county jail for nine months to one year, or state prison."
+vc-2616,VC,2800.2(a),DISREGARD SAFETY:EVADE PO,180-365 DA JAIL,180-365 DA JAIL,no,yes,no,no,"VEH 2800.2(a): county jail for six months to one year, or state prison."
+pc-2196,PC,311.2(c),DIST OBSC MTR MNR SX W/PR,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,no,"PC 311.2(c)(1): county jail up to one year, or state prison."
+pc-675,PC,502.7(d),TELCOM FRAUD:ISSUER GAIN,1-180 DA JAIL,1-180 DA JAIL,no,yes,no,no,"PC 502.7(d): ""a misdemeanor or a felony""."

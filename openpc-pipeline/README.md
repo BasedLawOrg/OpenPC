@@ -18,12 +18,23 @@ openpc-pipeline/
   tools/rebuild.py        base + additions + corrections -> OpenPC.html (data block only)
   tools/update.py         refresh base data from DOJ / leginfo
   tools/check_sentences.py  screen sentence ranges against statute text -> review/sentences.csv
+  tools/punishment_diff.py  compare every felony's full punishment with the statute -> review/punishment_diff.csv
+  tools/misdemeanor_diff.py  the same comparison for misdemeanors -> review/misdemeanor_diff.csv
   tools/listrules.py      list-statute clauses (1192.7(c), 667.5(c), 290(c)) used to explain, audit, classify
   tools/generate.py       derives fields for rows that are new in a DOJ refresh
   tools/embed.py          writes the data block and proves nothing else in the page changed
   tools/extract.py        one-time bootstrap from an app file
   cache/                  downloads and cache/leginfo/reference.json (full codes, pipeline only; gitignored)
   review/sentences.csv    output of check_sentences.py
+  review/punishment_diff.csv      output of punishment_diff.py
+  review/punishment_triage.json   what a reader concluded about each flagged row; written by people
+  review/punishment_sections.json punishment sections missing from texts.json, from the leginfo export
+  review/punishment_fixes_applied_2026-12-22.csv the 181 corrections applied that day, before and after
+  review/misdemeanor_diff.csv, _triage.json, _sections.json  the same three files for misdemeanor_diff.py
+  review/misdemeanor_fixes_applied_2026-12-22.csv  the 269 corrections applied that day, before and after
+  review/misdemeanor_judgment_calls_2026-12-22.csv  the judgment calls and the attorney's decision on each
+  review/infraction_fixes_applied_2026-12-22.csv  the 41 infraction-row fixes applied that day
+  review/infraction_judgment_calls_2026-12-22.csv  35 infraction rows and the attorney's decision on each
   tests/                  python3 -m unittest discover -s tests -v
   REVIEW.md               open legal questions for an attorney
 ```

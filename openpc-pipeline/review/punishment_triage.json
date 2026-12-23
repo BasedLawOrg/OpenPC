@@ -1,0 +1,1801 @@
+{
+ "_readme": [
+  "Readings of the rows tools/punishment_diff.py flags, copied into review/punishment_diff.csv. The tool reads this file and never writes it.",
+  "fix = the statute text contradicts the row; fixed = that, and corrected in data/corrections.json; attorney = turns on judgment or a missing source; ok = the row is right.",
+  "Read against data/texts.json (leginfo export of 2026-11-22). The rows that turned on judgment were decided by the attorney on 2026-12-22."
+ ],
+ "rows": {
+  "bp-1139": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "bp-1343": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 6126: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "bp-1414": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 11320: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "bp-835": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 2052: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "cc-762": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31411: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "el-3939": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. ELEC 18660: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "el-3956": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. ELEC 18560: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "gc-4184": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. GOV 8670.64: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "gc-4185": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. GOV 8670.64: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "gc-642": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. GOV 27443: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "gc-660": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. GOV 27443: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "hn-1097": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. HN 306 says only \"guilty of a felony\", so PC 18(a) sets 16 months, 2 or 3 years in state prison."
+  },
+  "hn-1200": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. HN 304 says only \"guilty of a felony\", so PC 18(a) sets 16 months, 2 or 3 years in state prison."
+  },
+  "hn-3508": {
+   "reading": "ok",
+   "note": "HN 264(b) sets PC 1170(h)."
+  },
+  "hs-1871": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. HS 11377(a): county jail up to one year, or PC 1170(h) instead if the person has a listed prior."
+  },
+  "hs-1896": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HS 11351.5: 2, 3 or 4 years under PC 1170(h). 3, 4 or 5 is the old term; REVIEW.md section 3 lists it as correct and should be updated."
+  },
+  "hs-1902": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "hs-2001": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HS 11362.4(d) is punished under HS 11379.6: 3, 5 or 7 years under PC 1170(h)."
+  },
+  "hs-2003": {
+   "reading": "ok",
+   "note": "HS 11360(a)(2) and (3): jail up to six months, or 2, 3 or 4 years under PC 1170(h) with listed priors."
+  },
+  "hs-2860": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. HS 12702 no longer has a subdivision (c)."
+  },
+  "hs-2927": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 12700: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "hs-3524": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 25189.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "hs-3525": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 25189.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "hs-3527": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 25189.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "hs-3529": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 25189.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "hs-5782": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "hs-640": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HS 44209: up to one year in county jail or PC 1170(h) with no stated term (16 months, 2 or 3 years). Not 1-5 years. Also a wobbler."
+  },
+  "ic-1357": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. INS 1871.4: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "ic-297": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "ic-617": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. INS 1871.4: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "ic-632": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. INS 1871.4: a PC 1170(h) felony."
+  },
+  "ic-673": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. INS 1871.4: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-1108": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-1109": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-1111": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-1128": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-1143": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-1146": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 368: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-116": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 243.6: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-117": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 245.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-118": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 245.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-1196": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 587.1: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-12": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 193: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-1233": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 592: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-1257": {
+   "reading": "ok",
+   "note": "PC 4600(a) over $950 has no jail alternative; $950 or less is a misdemeanor."
+  },
+  "pc-1267": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-1269": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 473: a PC 1170(h) felony."
+  },
+  "pc-1270": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 473: a PC 1170(h) felony."
+  },
+  "pc-1272": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-1280": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-1281": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-1285": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-1286": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-129": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 243(d): county jail up to one year, or 2, 3 or 4 years under 1170(h). A wobbler with 1170(h)."
+  },
+  "pc-132": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 243.3: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-139": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. Plain battery is a misdemeanor (PC 243(a)). The felony forms, PC 243(c) and (d), have their own rows."
+  },
+  "pc-1399": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 387: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-143": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 243(c)(1) and (2): county jail up to one year, or 16 months, 2 or 3 years under 1170(h). A wobbler with 1170(h)."
+  },
+  "pc-144": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 243(c)(1) and (2): county jail up to one year, or 16 months, 2 or 3 years under 1170(h). A wobbler with 1170(h)."
+  },
+  "pc-147": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 4501.1: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-1492": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 537e: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-1531": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 14166: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-16": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-162": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 244.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-1654": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1655": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1656": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1657": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1658": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-166": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 218.1: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-1707": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1708": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1709": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1710": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1711": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1712": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1713": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1714": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1715": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1716": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1717": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1718": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1719": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1720": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1721": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1722": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1723": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1724": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1725": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 602 makes these trespasses misdemeanors and states no felony punishment. A felony needs a separate statute, PC 186.22(d) or PC 422.7."
+  },
+  "pc-1802": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 597b: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-1810": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 598d(b): a first offense is a misdemeanor. A second (598d(c)) is state prison, not less than two nor more than five years, with no jail alternative. The row should say it needs a prior."
+  },
+  "pc-185": {
+   "reading": "ok",
+   "note": "PC 4500: death or life without parole; if the victim survives, life without possibility of parole for nine years."
+  },
+  "pc-2040": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 647.6: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2076": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 290.018 sets the penalty by the case that required registration: state prison only if it was a felony (b), a misdemeanor only if it was a misdemeanor (a). Neither offers the other as an alternative."
+  },
+  "pc-21": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 399.5: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2105": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which is about sexually violent predators."
+  },
+  "pc-213": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 76(a)(2), second conviction: PC 1170(h) only, no jail alternative. Not a wobbler; DOJ's \"OR J\" fits a first offense."
+  },
+  "pc-2134": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 289.6: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2147": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. The unlawful-entry form is PC 647.6(b): state prison, or county jail up to one year. A wobbler."
+  },
+  "pc-2148": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. The unlawful-entry form is PC 647.6(b): state prison, or county jail up to one year. A wobbler."
+  },
+  "pc-2154": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 314: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2172": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 311.9(a): PC 311.2(a) with a listed prior is a felony punished under PC 1170(h), with no county jail alternative."
+  },
+  "pc-2174": {
+   "reading": "ok",
+   "note": "Left as is by attorney decision, 2026-12-22. PC 311.2(c)(1): a prior conviction makes this a felony, so this prior-conviction row isn't a wobbler."
+  },
+  "pc-2177": {
+   "reading": "ok",
+   "note": "Left as is by attorney decision, 2026-12-22. PC 311.9(b): with a prior, PC 1170(h) and no jail alternative. But 311.4 requires registration (PC 290(c)), and PC 1170(h)(3) sends registrants to state prison. PC 311.9 confirmed on leginfo 2026-12-22."
+  },
+  "pc-2178": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 311.9(c): PC 311.7 is a felony under PC 1170(h) only when the person was twice convicted before."
+  },
+  "pc-218": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 11418(d): state prison, not 1170(h). The 1170(h) language belongs to 11418(a)."
+  },
+  "pc-2188": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 288.2(b) is now a definition, not an offense. PC 288.2(a)(1) and (a)(2) have their own rows."
+  },
+  "pc-219": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 11418(d): state prison, not 1170(h). The 1170(h) language belongs to 11418(a)."
+  },
+  "pc-2194": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 311.11(c): 16 months, or 2 or 5 years, or county jail up to one year. The row shows 3 years as the top term. Also a wobbler."
+  },
+  "pc-2198": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 311.9(a): PC 311.5 with a listed prior is a felony punished under PC 1170(h), with no county jail alternative."
+  },
+  "pc-2199": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 266j: 3, 6 or 8 years, not 3, 5 or 8."
+  },
+  "pc-22": {
+   "reading": "fixed",
+   "note": "1170(h) set back to \"No\" by attorney decision, 2026-12-22. PC 191.5(c)(2) names PC 1170(h), but this is a serious felony under PC 1192.8, so PC 1170(h)(3) requires state prison."
+  },
+  "pc-2202": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 311.11(c): 16 months, or 2 or 5 years, or county jail up to one year. The row shows 3 years as the top term. Also a wobbler."
+  },
+  "pc-2213": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 270 after a paternity adjudication: county jail up to one year, or state prison for one year and one day. Also a wobbler."
+  },
+  "pc-2296": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. PC 337.2 makes touting a misdemeanor and states no felony term. For a second offense it says only \"he shall be imprisoned.\""
+  },
+  "pc-2304": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 337j: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2306": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 337j: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2310": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 337j: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2312": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 337j: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-234": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 452: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2449": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-2519": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2520": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2521": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2522": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 182.5 is punished as specified in PC 182(a), which follows the target felony."
+  },
+  "pc-2539": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 653f(c): state prison for 2, 3 or 4 years, not 1170(h)."
+  },
+  "pc-254": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 520: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-2540": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2541": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2542": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 653f: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2545": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2577": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 153: every tier allows county jail or 1170(h), so it's a wobbler."
+  },
+  "pc-259": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 520: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-26": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 193.5: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-260": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 520: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-2608": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 136.1: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2609": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 136.1: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-261": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 523(a) is punished as completed extortion: PC 520, 2, 3 or 4 years under 1170(h). The row shows 5, 6 or 7. PC 520 confirmed on leginfo 2026-12-22."
+  },
+  "pc-2610": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 136.1: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2611": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 136.1: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2620": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 141(b): \"two, three, or five years in the state prison.\" 1170(h) applies to 141(c)."
+  },
+  "pc-264": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2647": {
+   "reading": "ok",
+   "note": "PC 4530(c) is an escape punished as 4530(b), 16 months, 2 or 3 years, when there's no force."
+  },
+  "pc-265": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-267": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2679": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 4533: a PC 1170(h) felony."
+  },
+  "pc-268": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-2680": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 836.6: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2681": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 836.6: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2682": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 4532(a)(1): state prison for one year and one day, or county jail up to one year. The description says force or violence, but (a)(1) is the no-force form; force is (a)(2), 2, 4 or 6 years."
+  },
+  "pc-2689": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 4011.7: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2693": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 126: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-27": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 193.5: a wobbler: the punishment clause allows county jail as an alternative. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-2714": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 126: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-2725": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 126: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-2735": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 166: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2806": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 137(a) says only \"guilty of a felony\", so PC 18(a) makes it state prison. The 1170(h) in the section belongs to 137(b)."
+  },
+  "pc-282": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-285": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-2853": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 417(b): 16 months, or 2 or 3 years, not 1, 2 or 3."
+  },
+  "pc-288": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-2939": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 26100: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-294": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-298": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-2981": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 31500: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-302": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-3021": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 25850(c)(5) and (6), the felony forms with a jail alternative, are wobblers."
+  },
+  "pc-3044": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 18745: state prison for life with the possibility of parole. The row shows 6, 12 or 16 years."
+  },
+  "pc-309": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 498: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-3093": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 28250: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-3094": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 28250: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-3122": {
+   "reading": "ok",
+   "note": "PC 4574(a) has no jail alternative. The checker misread \"any jail\" in the definition of the offense."
+  },
+  "pc-3174": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 28250: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-3259": {
+   "reading": "ok",
+   "note": "PC 653t(c): the felony form (serious injury or loss over $10,000) has no jail alternative."
+  },
+  "pc-3268": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 404.6: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-342": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-362": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 498: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-3633": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 374.2: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-3654": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 368(b)(1): state prison for 2, 3 or 4 years, not 1170(h)."
+  },
+  "pc-3676": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 237(a) has two tiers: county jail for plain false imprisonment, and PC 1170(h) with no jail alternative when effected by violence, menace, fraud, or deceit."
+  },
+  "pc-3684": {
+   "reading": "ok",
+   "note": "PC 237(b) points to PC 368(f): 2, 3 or 4 years under 1170(h)."
+  },
+  "pc-373": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 666(a) and 666.1(a)(1) both allow county jail as an alternative."
+  },
+  "pc-375": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-377": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-378": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-38": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-387": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-389": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-39": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-391": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-396": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-40": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-407": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-4148": {
+   "reading": "ok",
+   "note": "2, 3 or 4 years is the added term in PC 186.22(b)(1)(A). Whether this belongs in the list as a charge is already an open question in REVIEW.md."
+  },
+  "pc-4150": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 245.6: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-424": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 473: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-425": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 473: a wobbler: the punishment clause allows county jail as an alternative; a PC 1170(h) felony."
+  },
+  "pc-4352": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-4356": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-4425": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-4427": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-47": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-48": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 243.4: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-49": {
+   "reading": "ok",
+   "note": "3, 6 or 8 years is right for an adult victim. PC 264(c) sets 9, 11 or 13 (under 14) or 7, 9 or 11 (14 to 17) for 261(a)(2)."
+  },
+  "pc-490": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 126: a PC 1170(h) felony. Confirmed on leginfo 2026-12-22."
+  },
+  "pc-50": {
+   "reading": "ok",
+   "note": "3, 6 or 8 years is right for an adult victim. PC 264(c) sets 9, 11 or 13 (under 14) or 7, 9 or 11 (14 to 17) for 261(a)(2)."
+  },
+  "pc-51": {
+   "reading": "ok",
+   "note": "3, 6 or 8 years is right for an adult victim. PC 264(c) sets 9, 11 or 13 (under 14) or 7, 9 or 11 (14 to 17) for 261(a)(2)."
+  },
+  "pc-52": {
+   "reading": "ok",
+   "note": "3, 6 or 8 years is right for an adult victim. PC 264(c) sets 9, 11 or 13 (under 14) or 7, 9 or 11 (14 to 17) for 261(a)(2)."
+  },
+  "pc-546": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 532a: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-574": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-576": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-580": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-590": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 653w: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-591": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-64": {
+   "reading": "ok",
+   "note": "3, 6 or 8 years is right for an adult victim. PC 264(c) sets 9, 11 or 13 (under 14) or 7, 9 or 11 (14 to 17) for 261(a)(2)."
+  },
+  "pc-654": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-655": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-680": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 550: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-681": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 550: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-79": {
+   "reading": "ok",
+   "note": "3, 6 or 8 years is right for an adult victim. PC 264(c) sets 9, 11 or 13 (under 14) or 7, 9 or 11 (14 to 17) for 261(a)(2)."
+  },
+  "pc-80": {
+   "reading": "ok",
+   "note": "3, 6 or 8 years is right for an adult victim. PC 264(c) sets 9, 11 or 13 (under 14) or 7, 9 or 11 (14 to 17) for 261(a)(2)."
+  },
+  "pc-814": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502.8: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-82": {
+   "reading": "ok",
+   "note": "Corrected 2026-12-21; the other forms are in the row's note."
+  },
+  "pc-85": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-86": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-88": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pc-884": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-887": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-922": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 532a(4): the false-identity form is punishable under PC 1170(h) or by county jail up to one year."
+  },
+  "pc-932": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 502: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-936": {
+   "reading": "fixed",
+   "note": "Changed 2026-12-22 by attorney decision. PC 332(a) is punished \"as in the case of larceny of property of like value.\" Over $950 that is PC 489(c): county jail up to one year or PC 1170(h)."
+  },
+  "pc-944": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 551: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-952": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 537: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-955": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "pr-969": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PRC 14591: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "rt-3972": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. RTC 19721: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-2589": {
+   "reading": "ok",
+   "note": "Corrected 2026-12-21; the other forms are in the row's note."
+  },
+  "vc-2785": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 72: a PC 1170(h) felony."
+  },
+  "vc-3295": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. VC 23103(c) punishes reckless driving with 5 to 90 days in county jail. The felony forms are VC 23104(b) and 23105, which have their own rows."
+  },
+  "vc-3296": {
+   "reading": "fixed",
+   "note": "Hidden 2026-12-22 by attorney decision. VC 23103(c) punishes reckless driving with 5 to 90 days in county jail. The felony forms are VC 23104(b) and 23105, which have their own rows."
+  },
+  "vc-3320": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 23104: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-3321": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 20001: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-3434": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 10501: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-3487": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 21464: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-3489": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 21464: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-4336": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 21651: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-620": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 10802: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "vc-623": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 10803: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "wc-3602": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "wc-3609": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "wi-2651": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WIC 7326: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "wi-2652": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WI 1768.7(b), without force: county jail or 1170(h), a wobbler. With force it's state prison, 2, 4 or 6 years."
+  },
+  "wi-2662": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WI 1768.7(b), by force: state prison for 2, 4 or 6 years, not 1170(h)."
+  },
+  "wi-2664": {
+   "reading": "ok",
+   "note": "The row's term matches the form it describes; the section has others."
+  },
+  "wi-2873": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WI 871.5(b) says only \"guilty of a felony\", so PC 18(a) makes it state prison. The 1170(h) belongs to 871.5(a)."
+  },
+  "wi-533": {
+   "reading": "ok",
+   "note": "WI 17410: county jail, or PC 1170(h) for not more than one year. The row's term, wobbler flag and 1170(h) flag are all right."
+  },
+  "wi-558": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WIC 10980: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "wi-560": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WIC 10980: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "wi-564": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WIC 10980: a wobbler: the punishment clause allows county jail as an alternative."
+  },
+  "pc-2053": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2096": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2065": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2068": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2070": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2072": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2074": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2078": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2080": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2082": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2084": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2055": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "pc-2059": {
+   "reading": "ok",
+   "note": "Checker error: it read PC 290.018(f), which covers only sexually violent predators. PC 290.018(b) is state prison only. Wobbler flag removed 2026-12-22 by attorney decision."
+  },
+  "cc-696": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-537": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-742": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "cc-744": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-746": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-750": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-752": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-754": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-693": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-694": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-695": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-697": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-698": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-699": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-554": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-756": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "pc-3003": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 27590: a PC 1170(h) felony."
+  },
+  "pc-3001": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 27590: a PC 1170(h) felony."
+  },
+  "pc-3161": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 27590: a PC 1170(h) felony."
+  },
+  "pc-3086": {
+   "reading": "fixed",
+   "note": "Applied by attorney decision, 2026-12-22. PC 27590(b)(6): 2, 3 or 4 years under PC 1170(h), with no county jail alternative, when the dealer knows or should know the buyer is a minor. The row has a note on the exceptions."
+  },
+  "pc-3159": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 27590: a PC 1170(h) felony."
+  },
+  "pc-3142": {
+   "reading": "fixed",
+   "note": "Applied by attorney decision, 2026-12-22. PC 27590(c)(1): county jail up to one year, or PC 1170(h) (16 months, 2 or 3 years). The 2, 3 or 4 years applies only under (b)(2)-(5). The row has a note on the exceptions."
+  },
+  "pc-2999": {
+   "reading": "fixed",
+   "note": "Applied by attorney decision, 2026-12-22. PC 27590(c)(5): county jail up to one year, or PC 1170(h) (16 months, 2 or 3 years). The 2, 3 or 4 years applies only under (b)(2)-(5). The row has a note on the exceptions."
+  },
+  "pc-3088": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 27590: a PC 1170(h) felony."
+  },
+  "cc-635": {
+   "reading": "ok",
+   "note": "Read against CORP 14022 in the official export 2026-12-22. Matches."
+  },
+  "cc-636": {
+   "reading": "ok",
+   "note": "Read against CORP 14022 in the official export 2026-12-22. Matches."
+  },
+  "cc-637": {
+   "reading": "ok",
+   "note": "Read against CORP 14022 in the official export 2026-12-22. Matches."
+  },
+  "cc-638": {
+   "reading": "ok",
+   "note": "Read against CORP 14023 in the official export 2026-12-22. Matches."
+  },
+  "hs-1847": {
+   "reading": "fixed",
+   "note": "Relabeled a misdemeanor by attorney decision, 2026-12-22. HS 11152 states no punishment and no section makes it a felony. HS 11374: a misdemeanor, 15 to 180 days. Relabeled because the app has no misdemeanor row for it."
+  },
+  "hs-1960": {
+   "reading": "fixed",
+   "note": "Hidden by attorney decision, 2026-12-22. HS 11157 states no punishment and no section makes it a felony, so HS 11374 makes it a misdemeanor. The misdemeanor row is hs-1850."
+  },
+  "hs-1961": {
+   "reading": "fixed",
+   "note": "Hidden by attorney decision, 2026-12-22. HS 11166 states no punishment and no section makes it a felony, so HS 11374 makes it a misdemeanor. The misdemeanor row is hs-1895."
+  },
+  "pc-2733": {
+   "reading": "ok",
+   "note": "Procedural section, not an offense. No sentence to compare."
+  },
+  "pc-31": {
+   "reading": "ok",
+   "note": "PC 151(a)(2) says \"a felony\" and states no punishment, so PC 18(a) applies. Matches."
+  },
+  "pc-2654": {
+   "reading": "ok",
+   "note": "Fugitive arrest, not an offense. No sentence to compare."
+  },
+  "pc-2649": {
+   "reading": "ok",
+   "note": "Fugitive arrest, not an offense. No sentence to compare."
+  },
+  "pc-2712": {
+   "reading": "ok",
+   "note": "Parole revocation, not an offense. No sentence to compare."
+  },
+  "pc-5779": {
+   "reading": "ok",
+   "note": "An enhancement (3, 4 or 5 years added); the DOJ row has no sentence."
+  },
+  "pc-895": {
+   "reading": "fixed",
+   "note": "Relabeled a misdemeanor by attorney decision, 2026-12-22. PC 529.5(b) punishes a repeat conviction with county jail up to one year. Relabeled because the app has no misdemeanor row for it."
+  },
+  "pc-4132": {
+   "reading": "ok",
+   "note": "Procedural section, not an offense. No sentence to compare."
+  },
+  "bp-1306": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. BP 10238.6 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "bp-1403": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. BP 10250.52 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "bp-3521": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. BP 2053 is no longer in the code. BP 2052(a) now covers practicing medicine without a license. Kept, with a note on the row."
+  },
+  "ec-628": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. EC 94319.14 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "ec-629": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. EC 94320 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "ec-630": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. EC 94320 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "fc-1338": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. Financial Code 1823 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "fc-600": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. Financial Code 3352 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "fc-1123": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. Financial Code 3361 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "fc-1124": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. Financial Code 3531 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "gc-3718": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. GC 6254.21 is no longer in the code. PC 76.5 now covers posting an official's home address or telephone number with intent to cause great bodily harm. Kept, with a note on the row."
+  },
+  "hs-3600": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. HS 120291 is no longer in the code. HS 120290, as rewritten effective January 1, 2018, makes exposing or transmitting a disease a misdemeanor. Kept, with a note on the row."
+  },
+  "pc-2661": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. PC 2042 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "pc-4424": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. PC 288a is no longer in the code. It was renumbered PC 287 on January 1, 2019. Kept, with a note on the row."
+  },
+  "pc-4428": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. PC 288a is no longer in the code. It was renumbered PC 287 on January 1, 2019. Kept, with a note on the row."
+  },
+  "pc-4429": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. PC 288a is no longer in the code. It was renumbered PC 287 on January 1, 2019. Kept, with a note on the row."
+  },
+  "pc-2023": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. Section corrected to 314(1); sex registration changed to Yes; note added."
+  },
+  "wi-2650": {
+   "reading": "fixed",
+   "note": "By attorney decision, 2026-12-22. WI 3002 is no longer in the code, and no replacement was found. Kept, with a note on the row."
+  },
+  "fa-3526": {
+   "reading": "ok",
+   "note": "FAC 35283 calls it a felony and sets six months to one year. The row shows that."
+  },
+  "pc-5784": {
+   "reading": "ok",
+   "note": "286(a) defines the offense; the punishments are in (b)-(k), which have their own rows."
+  },
+  "pc-4355": {
+   "reading": "ok",
+   "note": "451(e) makes the term consecutive; the punishment is in (a)-(d)."
+  },
+  "bp-657": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "bp-1307": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "bp-1383": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "bp-1375": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "bp-627": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 17511.9: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "bp-626": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 17511.9: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "bp-1451": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 17550.19: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "bp-656": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 585: a PC 1170(h) felony."
+  },
+  "bp-595": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 585: a PC 1170(h) felony."
+  },
+  "bp-1541": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. BPC 7739: a PC 1170(h) felony."
+  },
+  "cc-748": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-758": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 25540: a PC 1170(h) felony."
+  },
+  "cc-658": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a PC 1170(h) felony."
+  },
+  "cc-705": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "cc-706": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "cc-707": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "cc-659": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a PC 1170(h) felony."
+  },
+  "cc-710": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a PC 1170(h) felony."
+  },
+  "cc-712": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a PC 1170(h) felony."
+  },
+  "cc-714": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a PC 1170(h) felony."
+  },
+  "cc-716": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CORP 31410: a PC 1170(h) felony."
+  },
+  "ci-770": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 1695.8: a PC 1170(h) felony."
+  },
+  "ci-772": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 1695.8: a PC 1170(h) felony."
+  },
+  "ci-774": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 1695.8: a PC 1170(h) felony."
+  },
+  "ci-1314": {
+   "reading": "fixed",
+   "note": "Hidden by attorney decision, 2026-12-22. CI 1812.125 makes only 1812.116(b) and (c) punishable as a felony. Subdivision (a) is a misdemeanor (1812.125(b)) and has its own row, ci-1313."
+  },
+  "ci-1316": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 1812.125: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "ci-1359": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 1812.125: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "ci-1361": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 1812.125: a PC 1170(h) felony."
+  },
+  "ci-763": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "ci-1512": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "ci-778": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "ci-780": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "ci-782": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "ci-784": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "ci-1311": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "ci-786": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. CIV 2945.7: a PC 1170(h) felony."
+  },
+  "fa-326": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. FAC 17701: a PC 1170(h) felony."
+  },
+  "fa-321": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. FAC 17701: a PC 1170(h) felony."
+  },
+  "fa-1391": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. FAC 18932: a PC 1170(h) felony."
+  },
+  "gc-861": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. GOV 66499.31: a wobbler (county jail is an alternative)."
+  },
+  "hn-2410": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HNC 668: a PC 1170(h) felony."
+  },
+  "hn-3316": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HNC 668: a PC 1170(h) felony."
+  },
+  "hn-3317": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HNC 668: a PC 1170(h) felony."
+  },
+  "hs-3623": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 109370: a wobbler (county jail is an alternative)."
+  },
+  "hs-3565": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 109370: a wobbler (county jail is an alternative)."
+  },
+  "hs-3566": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 109370: a wobbler (county jail is an alternative)."
+  },
+  "hs-1908": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-1914": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-1848": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-1849": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-1874": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371.1: a PC 1170(h) felony."
+  },
+  "hs-1863": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371.1: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-1864": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371.1: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-1865": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371.1: a PC 1170(h) felony."
+  },
+  "hs-1853": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 11371.1: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-3223": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 12700: a PC 1170(h) felony."
+  },
+  "hs-3554": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 25191: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-3556": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. HSC 25191: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "hs-588": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 126: a PC 1170(h) felony."
+  },
+  "ic-1476": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. INS 1814: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "ic-614": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. INS 1814: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "ic-616": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. INS 1814: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "lc-1368": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. LAB 3218: a wobbler (county jail is an alternative)."
+  },
+  "pc-2910": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 25110: a PC 1170(h) felony."
+  },
+  "pc-3196": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 29700: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "pc-3198": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 29700: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "pc-2945": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 29700: a PC 1170(h) felony."
+  },
+  "pc-3114": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 30725: a PC 1170(h) felony."
+  },
+  "pc-2175": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 313.4: a PC 1170(h) felony."
+  },
+  "pc-2206": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 313.4: a PC 1170(h) felony."
+  },
+  "pc-2184": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 313.4: a PC 1170(h) felony."
+  },
+  "pc-2187": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 313.4: a PC 1170(h) felony."
+  },
+  "pc-2537": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 33: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "pc-2977": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 33215: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "pc-2265": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a PC 1170(h) felony."
+  },
+  "pc-388": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 489: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "pc-2262": {
+   "reading": "fixed",
+   "note": "Applied by attorney decision, 2026-12-22. 1170(h), inferred from PC 337.7; the row has a note saying so."
+  },
+  "pc-3701": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 423.3: a PC 1170(h) felony."
+  },
+  "pc-3702": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 423.3: a PC 1170(h) felony."
+  },
+  "pc-3699": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 423.3: a PC 1170(h) felony."
+  },
+  "pc-3700": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 423.3: a PC 1170(h) felony."
+  },
+  "pc-427": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 478: a PC 1170(h) felony."
+  },
+  "pc-913": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 570: a PC 1170(h) felony."
+  },
+  "ui-577": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-602": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-1340": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-567": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-1341": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-1344": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-569": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-570": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-568": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-665": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-845": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "ui-598": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. UIC 2122: a wobbler (county jail is an alternative)."
+  },
+  "vc-2418": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 23550: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "vc-2417": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 23550: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "vc-4229": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 23550: a wobbler (county jail is an alternative); a PC 1170(h) felony."
+  },
+  "vc-2407": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 23554: a wobbler (county jail is an alternative)."
+  },
+  "vc-3412": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 2478: a PC 1170(h) felony."
+  },
+  "vc-3414": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 2478: a PC 1170(h) felony."
+  },
+  "vc-3416": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 2478: a PC 1170(h) felony."
+  },
+  "vc-3417": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 2478: a PC 1170(h) felony."
+  },
+  "vc-3419": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. VEH 2478: a PC 1170(h) felony."
+  },
+  "wi-530": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. PC 126: a PC 1170(h) felony."
+  },
+  "wi-534": {
+   "reading": "fixed",
+   "note": "Applied 2026-12-22. WIC 10980: a PC 1170(h) felony."
+  },
+  "bp-1976": {
+   "reading": "ok",
+   "note": "BPC 4336(a): a felony only when a minor is used as an agent; PC 18(a) term, state prison. The row matches that case."
+  },
+  "fc-1346": {
+   "reading": "ok",
+   "note": "Read against FIN 17414 in the official export 2026-12-22. Matches."
+  },
+  "fc-1496": {
+   "reading": "ok",
+   "note": "Read against FIN 2152 in the official export 2026-12-22. Matches."
+  },
+  "gc-594": {
+   "reading": "ok",
+   "note": "Read against GOV 1097 in the official export 2026-12-22. Matches."
+  },
+  "pc-2216": {
+   "reading": "ok",
+   "note": "Read against PEN 283 in the official export 2026-12-22. Matches."
+  },
+  "pc-2805": {
+   "reading": "ok",
+   "note": "Read against PEN 639 + PC 18 in the official export 2026-12-22. Matches."
+  },
+  "vc-2420": {
+   "reading": "ok",
+   "note": "Read against VEH 23554 in the official export 2026-12-22. Matches."
+  },
+  "vc-2406": {
+   "reading": "ok",
+   "note": "Read against VEH 23554 in the official export 2026-12-22. Matches."
+  },
+  "vc-2427": {
+   "reading": "ok",
+   "note": "Read against VEH 23554 in the official export 2026-12-22. Matches."
+  },
+  "vc-2429": {
+   "reading": "ok",
+   "note": "Read against VEH 23554 in the official export 2026-12-22. Matches."
+  }
+ }
+}

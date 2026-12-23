@@ -41,7 +41,7 @@ FLAG_FIELDS = ["strike", "serious", "violent", "superStrike", "sexReg"]   # 'Y' 
 TEXT_CODE_MAP = {
     "PC": "PEN", "HS": "HSC", "VC": "VEH", "BP": "BPC", "WI": "WIC", "FG": "FGC", "EL": "ELEC",
     "CC": "CORP", "CI": "CIV", "HN": "HNC", "PR": "PRC", "GC": "GOV", "RT": "RTC", "IN": "INS",
-    "LC": "LAB", "FA": "FAC", "UI": "UIC", "FC": "FAM", "ED": "EDC", "MV": "MVC", "PU": "PUC",
+    "LC": "LAB", "FA": "FAC", "UI": "UIC", "FC": "FIN", "ED": "EDC", "MV": "MVC", "PU": "PUC",
     "SH": "SHC", "CP": "CCP", "CO": "COM", "FI": "FIN", "GO": "GOV", "MC": "MIL", "WC": "WAT",
     "CV": "CIV", "IC": "INS", "EC": "EDC",
 }

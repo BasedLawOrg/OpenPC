@@ -29,6 +29,7 @@ sys.path.insert(0, str(TOOLS))
 import common as C          # noqa: E402
 import generate as G        # noqa: E402
 import listrules as L       # noqa: E402
+import punishment_diff as P  # noqa: E402
 import update as U          # noqa: E402
 
 APP_STUB = """<!DOCTYPE html><html><body>
@@ -139,7 +140,7 @@ class EndToEnd(unittest.TestCase):
         rows = json.loads(json.dumps(self.s.rows))
         by = {r["id"]: r for r in rows}
         by["pc-168"]["desc"] = "ADW:FORCE LIKELY GBI"         # DOJ revises a corrected row's literal
-        by["pc-82"]["sentence"] = "3,4,7 YRS"                 # plain row: new sentence
+        by["pc-85"]["sentence"] = "3,4,7 YRS"                 # plain row: new sentence
         by["pc-97"]["desc"] = "BATTERY:PERSON"                # plain row: new literal
         dropped = [by.pop("pc-4357"), by.pop("pc-2443")]       # one plain row, one corrected row vanish
         doj = [r for r in rows if r["id"] in by and "-enh-" not in r["id"]]
@@ -164,8 +165,8 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(app["pc-168"]["desc"], "ADW/FORCE:POSSIBLE GBI")   # fingerprint protected
         self.assertEqual(base["pc-168"]["_dojDesc"], "ADW:FORCE LIKELY GBI")
         self.assertEqual((app["pc-168"]["serious"], app["pc-168"]["strike"]), ("C", "C"))
-        self.assertEqual(app["pc-82"]["sentence"], self.s.rows[SAMPLE_IDS.index("pc-82")]["sentence"])   # kept
-        self.assertEqual(base["pc-82"]["_dojSentence"], "3,4,7 YRS")
+        self.assertEqual(app["pc-85"]["sentence"], self.s.rows[SAMPLE_IDS.index("pc-85")]["sentence"])   # kept
+        self.assertEqual(base["pc-85"]["_dojSentence"], "3,4,7 YRS")
         self.assertIn("sentences where macrcode.csv disagrees: 1", out)
         self.assertEqual(app["pc-97"]["desc"], "BATTERY:PERSON")
         self.assertTrue(app["pc-265"]["pc1170h"])
@@ -197,7 +198,7 @@ class EndToEnd(unittest.TestCase):
         run("update.py", *args, "--take-doj-sentences", env=self.s.env)
         run("rebuild.py", env=self.s.env)
         app = {r["id"]: r for r in self.s.data()["offenses"]}
-        self.assertEqual((app["pc-82"]["sentence"], app["pc-82"]["expMax"]), ("3,4,7 YRS", {"y": 7, "m": 0, "d": 0}))
+        self.assertEqual((app["pc-85"]["sentence"], app["pc-85"]["expMax"]), ("3,4,7 YRS", {"y": 7, "m": 0, "d": 0}))
         self.assertEqual(sha(self.s.root / "data/corrections.json"), corr_hash)
 
     def test_prune_never_removes_corrected_or_handmade_rows(self):
@@ -331,6 +332,34 @@ class Units(unittest.TestCase):
         self.assertEqual(L.strike_from("C", "N"), "C")
         self.assertEqual(L.strike_from("N", "C"), "C")
         self.assertEqual(L.strike_from("N", "N"), "N")
+
+
+class PunishmentDiff(unittest.TestCase):
+    """tools/punishment_diff.py on the real statute texts."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.texts = C.load_json(PIPE / "data/texts.json")
+        cls.base = {r["id"]: r for r in C.load_json(PIPE / "data/offenses.json")}
+
+    def result(self, rid, **changes):
+        return P.compare(dict(self.base[rid], **changes), self.texts)
+
+    def test_catches_wrong_sentences(self):
+        for rid, wrong, right in [("pc-3689", "3,4,5 YRS", "5,8,12 YRS"),                   # PC 236.1(a)
+                                  ("pc-43", "5,8,11 YRS", "LIFE"),                           # PC 209(b)(1)
+                                  ("pc-217", "LIFE", "LIFE W/O PAROLE")]:                    # PC 11418(b)(2)
+            self.assertEqual(self.result(rid, sentence=wrong)["result"], "MISMATCH", rid)
+            self.assertEqual(self.result(rid, sentence=right)["result"], "match", rid)
+
+    def test_same_maximum_is_not_enough(self):
+        # PC 266j is 3, 6 or 8 years. check_sentences.py compares maximums and passes 3, 5 or 8.
+        self.assertEqual(self.result("pc-2199", sentence="3,5,8 YRS")["result"], "MISMATCH")
+        self.assertEqual(self.result("pc-2199", sentence="3,6,8 YRS")["result"], "match")
+
+    def test_reads_the_flags(self):
+        self.assertEqual(self.result("pc-2607")["wobbler_statute"], "yes")                  # PC 136.1(a)(1)
+        self.assertEqual(self.result("pc-218")["h_statute"], "no")                          # PC 11418(d): state prison
 
 
 @unittest.skipUnless(REAL_HTML.exists(), "OpenPC.html not found next to the pipeline")

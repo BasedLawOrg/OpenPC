@@ -1,0 +1,182 @@
+id,code,section,severity,desc,sentence_now,sentence_proposed,wobbler_now,wobbler_proposed,1170h_now,1170h_proposed,why
+cc-696,CC,25400(b),F,CRT ARTFCL TRD ACTVTY,"2,3,5 YRS OR F","2,3,5 YRS OR F",no,no,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-537,CC,25110,F,OFR/SELL UNQUALIF SECURTY,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-742,CC,25230(a),F,INVEST ADVISER W/OUT CERT,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,CORP 25540: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+cc-744,CC,25232.2(a),F,SUSP CERT WRK W/O CONSENT,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-746,CC,25235(a),F,EMPLY DVC/ETC TO DEFRAUD,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-750,CC,25235(c),F,PRINCIPLE FOR OWN ACCOUNT,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-752,CC,25235(d),F,ADVSR ENGAGE FRAUDULENT,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-754,CC,25235(e),F,ADVSR UNLAW REPRESENTATN,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-693,CC,25400(a)(1),F,FLS APPRNC EFF TRANS,"2,3,5 YRS OR F","2,3,5 YRS OR F",no,no,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-694,CC,25400(a)(2),F,FLS ENTR ORDR SEC PURCH,"2,3,5 YRS OR F","2,3,5 YRS OR F",no,no,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-695,CC,25400(a)(3),F,FLS ENTR ORDR SEC SALE,"2,3,5 YRS OR F","2,3,5 YRS OR F",no,no,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-697,CC,25400(c),F,CIRR INFO TO MAN SEC PRC,"2,3,5 YRS OR F","2,3,5 YRS OR F",no,no,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-698,CC,25400(d),F,FLS/MSLD SEC STMTS,"2,3,5 YRS OR F","2,3,5 YRS OR F",no,no,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-699,CC,25400(e),F,FLS OPR/CIR SEC INFO,"2,3,5 YRS OR F","2,3,5 YRS OR F",no,no,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-554,CC,25401,F,SEL/BUY SECURITY BY FRAUD,"2,3,5 YRS OR F","2,3,5 YRS OR F",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-756,CC,25404(a),F,ALTER FLS ENTRY TO IMPEDE,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+pc-3003,PC,27500(a),F,SELL F/ARM TO PROHIB PRSN,"2,3,4 YRS","2,3,4 YRS",no,no,no,yes,PC 27590: a PC 1170(h) felony.
+pc-3001,PC,27500(b),F,SELL/ETC F/ARM:PROHIB CLS,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 27590: a PC 1170(h) felony.
+pc-3161,PC,27505(a),F,SELL/LOAN/TRNSF F/ARM MNR,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 27590: a PC 1170(h) felony.
+pc-3159,PC,27515,F,SELL/LOAN F/ARM NONPRCHSR,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 27590: a PC 1170(h) felony.
+pc-3088,PC,27585(a),F,IMPRT/TRNSP F/ARM INTO ST,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 27590: a PC 1170(h) felony.
+bp-657,BP,11010(a),F,UNFILD NOTE:SELL/ETC:RLTY,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+bp-1307,BP,11018.2,F,SELL W/O PUBLIC REPORT,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+bp-1383,BP,11019(a),F,REAL ESTATE SALE/ETC VIOL,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+bp-1375,BP,11022(a),F,FALSE/ETC ADV:REAL ESTATE,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,BPC 11023: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+bp-627,BP,17511.12(a),F,TELE SELR FAIL MAINT BOND,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,BPC 17511.9: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+bp-626,BP,17511.3(a),F,FAIL TO REG AS TELE SELLR,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,BPC 17511.9: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+bp-1451,BP,17550.14(a),F,TRAVEL SRVC FAIL REIMBRSE,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,BPC 17550.19: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+bp-656,BP,580,F,SELL/ETC MED DEGREE/ETC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,no,no,yes,BPC 585: a PC 1170(h) felony.
+bp-595,BP,581,F,POSS ALTER/ETC MED CERT,"16 MO,2,3 YRS OR F","16 MO,2,3 YRS OR F",no,no,no,yes,BPC 585: a PC 1170(h) felony.
+bp-1541,BP,7737(a),F,FUNERAL EST VIOL TRUST,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,BPC 7739: a PC 1170(h) felony.
+cc-748,CC,25235(b),F,ENGAGE PRACT TO DEFRAUD,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-758,CC,25404(b),F,UNTRUE STATEMNT COMMISSNR,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 25540: a PC 1170(h) felony.
+cc-658,CC,31110,F,UNLAWF FRANCHISE SALE/ETC,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,CORP 31410: a PC 1170(h) felony.
+cc-705,CC,31119(a),F,SELL FRNCHS W/O DISCL DOC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,CORP 31410: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+cc-706,CC,31125(b),F,SOLCT FRNCHS AGREEMNT,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,CORP 31410: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+cc-707,CC,31200,F,MAKE UNTRUE STMNT APPLCTN,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,CORP 31410: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+cc-659,CC,31201,F,FALS/ETC STATEMNT:FRNCHSE,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 31410: a PC 1170(h) felony.
+cc-710,CC,31202,F,UNTRUE DSCLSR STATEMNT,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 31410: a PC 1170(h) felony.
+cc-712,CC,31203,F,VIOL COMMSSNR ORD FRNCHS,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 31410: a PC 1170(h) felony.
+cc-714,CC,31204(a),F,ALTER/ETC RCRD/ETC IMPEDE,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 31410: a PC 1170(h) felony.
+cc-716,CC,31204(b),F,UNTRUE STMNT DUR INVESTIG,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CORP 31410: a PC 1170(h) felony.
+ci-770,CI,1695.6(b)(2),F,RCRD INSTRUMNT CONVEYANCE,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 1695.8: a PC 1170(h) felony.
+ci-772,CI,1695.6(b)(3),F,TRANSFER INTEREST W/O NTC,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 1695.8: a PC 1170(h) felony.
+ci-774,CI,1695.6(b)(4),F,TRANSFER/ENCMBR W/O NTC,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 1695.8: a PC 1170(h) felony.
+ci-1316,CI,1812.116(b),F,VIOL DISCNT BUY SRVC REQ,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,CIV 1812.125: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+ci-1359,CI,1812.116(c)(1),F,VIOLATE DEPOSIT FUNDS REQ,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,CIV 1812.125: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+ci-1361,CI,1812.116(c)(2),F,WITHDRAW MONEY REQUEST,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,CIV 1812.125: a PC 1170(h) felony.
+ci-763,CI,2945.4(a),F,CLAIM/ETC FEE BFR FORCLSR,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+ci-1512,CI,2945.4(b),F,CLM/ETC FEE+10 PCT FRCLSR,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+ci-778,CI,2945.4(c),F,TAKE WAGE/LIEN FOR COMPNS,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+ci-780,CI,2945.4(d),F,RCV CONSIDERATN 3RD PRTY,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+ci-782,CI,2945.4(e),F,ACQUIRE INTEREST FORCLSR,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+ci-784,CI,2945.4(f),F,TAKE POA FROM OWNER,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+ci-1311,CI,2945.4(g),F,FORECLOSE:INDUCE CONTRACT,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+ci-786,CI,2945.4(h),F,AGREE ASSIST OWNR FORCLSR,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,CIV 2945.7: a PC 1170(h) felony.
+fa-326,FA,17551(a),F,MARK/ETC STOLN BOVINE/ETC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,no,no,yes,FAC 17701: a PC 1170(h) felony.
+fa-321,FA,17551(b),F,FIX BRND/ETC:STOL/BOV/ETC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,no,no,yes,FAC 17701: a PC 1170(h) felony.
+fa-1391,FA,18848,F,SEL UNINSPC STOCK/ETC:DEF,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,no,no,yes,FAC 18932: a PC 1170(h) felony.
+gc-861,GC,66499.30(b),F,UNLAW SELL/LEASE PROPERTY,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,no,GOV 66499.31: a wobbler (county jail is an alternative).
+hn-2410,HN,655(f),F,NEG USE WATERCRAFT UI:INJ,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,HNC 668: a PC 1170(h) felony.
+hn-3316,HN,656.2,F,FLR FURN INFO AFTR ACCDT,"16 MO,2,3 YRS OR F","16 MO,2,3 YRS OR F",yes,yes,no,yes,HNC 668: a PC 1170(h) felony.
+hn-3317,HN,656.3,F,FLR FURN INFO ACC CS DTH,"16 MO,2,3 YRS OR F","16 MO,2,3 YRS OR F",yes,yes,no,yes,HNC 668: a PC 1170(h) felony.
+hs-3623,HS,109290,F,TREATING CANCER:NO LIC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,no,HSC 109370: a wobbler (county jail is an alternative).
+hs-3565,HS,109300,F,UNLAW SALE/ETC CANCR CURE,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,no,HSC 109370: a wobbler (county jail is an alternative).
+hs-3566,HS,109365,F,FRAUD:ARREST/CURE CANCER,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,no,HSC 109370: a wobbler (county jail is an alternative).
+hs-1908,HS,11154(a),F,PRESCRIBE CNTL SUB,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-1914,HS,11154(b),F,SLICIT/ETC PRESC CNTL SUB,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-1848,HS,11155,F,ILLEGAL CNTL SUB PRESCRIP,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-1849,HS,11156,F,GIVE CNTL SUB TO ADDICT,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,HSC 11371: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-1874,HS,11173(a),F,OBTAIN CNTL SUB BY FRAUD,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,HSC 11371.1: a PC 1170(h) felony.
+hs-1863,HS,11173(b),F,FALSE STATEMENT:PRESCRIP,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,HSC 11371.1: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-1864,HS,11173(c),F,REP AS DR/ETC:GET C/SUB,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,HSC 11371.1: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-1865,HS,11173(d),F,FALSE LABEL ON CNTL SUB,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,HSC 11371.1: a PC 1170(h) felony.
+hs-1853,HS,11174,F,FALSE NAME:GET CNTL SUB,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,HSC 11371.1: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-3223,HS,12677,F,POSS FIREWORKS W/O PERMIT,"16 MO,2,3 YRS OR F","16 MO,2,3 YRS OR F",yes,yes,no,yes,HSC 12700: a PC 1170(h) felony.
+hs-3554,HS,25160(b)(1),F,TRNSP HAZ WAST NO PAPR:PR,"16,20,24 MO","16,20,24 MO",no,yes,no,yes,HSC 25191: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-3556,HS,25163(a)(1),F,TRNSP HAZ WASTE NO REG:PR,"16,20,24 MO","16,20,24 MO",no,yes,no,yes,HSC 25191: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+hs-588,HS,44059,F,FALSE STATMNT/ETC:CAR REP,"2,3,4 YRS","2,3,4 YRS",no,no,no,yes,PC 126: a PC 1170(h) felony.
+ic-1476,IC,1800(a),F,OPERATE W/O BAIL LICENSE,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,INS 1814: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+ic-614,IC,1800.7,F,FURN BAIL BOND:PAY/ETC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,INS 1814: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+ic-616,IC,1800.75,F,ADV BAIL BOND BUS W/O LIC,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,INS 1814: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+lc-1368,LC,3215,F,OFR/ETC REF:CLIENT REFERL,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,LAB 3218: a wobbler (county jail is an alternative).
+pc-2910,PC,25100(a),F,CRIM STORE F/ARM:1ST DEG,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 25110: a PC 1170(h) felony.
+pc-3196,PC,29610(a),F,MNR POSS HANDGUN W/PR,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,PC 29700: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+pc-3198,PC,29610(b),F,MNR POSS CENTERFR RFL PR,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,PC 29700: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+pc-2945,PC,29650,F,MINOR ILL POSS LIVE AMMO,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 29700: a PC 1170(h) felony.
+pc-3114,PC,30720(a),F,FAIL RELINQUISH SKS RIFLE,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 30725: a PC 1170(h) felony.
+pc-2175,PC,313.1(a),F,SEL/ETC HARM MAT:MNR W/PR,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,no,no,yes,PC 313.4: a PC 1170(h) felony.
+pc-2206,PC,313.1(b),F,MISREP PAR ADMT MNR H/MTR,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,no,no,yes,PC 313.4: a PC 1170(h) felony.
+pc-2184,PC,313.1(c)(1),F,HARM MTR:PUB VEND MACH:PR,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,no,no,yes,PC 313.4: a PC 1170(h) felony.
+pc-2187,PC,313.1(c)(2),F,HRM MTR:UNSUP VEND MAC:PR,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,no,no,yes,PC 313.4: a PC 1170(h) felony.
+pc-2537,PC,32,F,ACCESSORY AFTER THE FACT,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,yes,PC 33: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+pc-2977,PC,33210,F,MFG/ETC SHORT-BARREL GUN,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,PC 33215: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+pc-2265,PC,334(a),F,HIDDEN DEVICE TO DEFRAUD,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,PC 489: a PC 1170(h) felony.
+pc-388,PC,337.4,F,OBTAIN OVER $950 TOUTING,"16 MO,2,3 YRS OR F","16 MO,2,3 YRS OR F",no,yes,no,yes,PC 489: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+pc-3701,PC,423.2(a),F,VIOLENCE/ETC:REP HLTH SVS,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,PC 423.3: a PC 1170(h) felony.
+pc-3702,PC,423.2(b),F,FORCE ON PRSN:PLCE WRSHIP,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,PC 423.3: a PC 1170(h) felony.
+pc-3699,PC,423.2(e),F,DAMAGE PROP:REP HLTH SVS,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,no,no,yes,PC 423.3: a PC 1170(h) felony.
+pc-3700,PC,423.2(f),F,DAMAGE PROP:PLACE WORSHIP,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,no,no,yes,PC 423.3: a PC 1170(h) felony.
+pc-427,PC,477,F,COUNTERFEITING,"2,3,4 YRS","2,3,4 YRS",no,no,no,yes,PC 478: a PC 1170(h) felony.
+pc-913,PC,571(a),F,UNLAWFUL SUBLEASE OF VEH,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,PC 570: a PC 1170(h) felony.
+ui-577,UI,2101(a)(1),F,FALSE STATMNT/ETC:BENEFIT,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-602,UI,2102(a),F,FALS RPT/ETC:BENES O-O-ST,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-1340,UI,2106,F,FAIL TO FURNISH REPORT,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-567,UI,2107,F,WITHHOLD INFO OBTAIN BENE,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-1341,UI,2108,F,FAIL TO PAY CONTRIBUTIONS,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-1344,UI,2109,F,EXEC OFF/ETC FAIL RPT/ETC,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-569,UI,2110,F,FAIL PAY DEDUCT WITHHELD,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-570,UI,2110.5,F,FAIL WITHHOLD DEDUCTIONS,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-568,UI,2114,F,REP/ETC FAKE EMPLOYER/ETC,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-665,UI,2116(a),F,FALSE CERT MED COND:BENES,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-845,UI,2116(b),F,FRAUD STATMNT:BENES CLAIM,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+ui-598,UI,2121,F,AID/ETC PREP/ETC FAKE DOC,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",no,yes,no,no,UIC 2122: a wobbler (county jail is an alternative).
+vc-2418,VC,23152(a),F,DUI W/PRIORS:PER 23550 VC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,VEH 23550: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+vc-2417,VC,23152(b),F,DUI 0.08 W/PR:PER 23550VC,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,VEH 23550: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+vc-4229,VC,23152(f),F,DUI ANY DRUG W/PR,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,yes,VEH 23550: a wobbler (county jail is an alternative); a PC 1170(h) felony.
+vc-2407,VC,23153(d),F,DUI:ALC .04:CMRCL VEH:INJ,"16 MO,2,3 YRS","16 MO,2,3 YRS",no,yes,no,no,VEH 23554: a wobbler (county jail is an alternative).
+vc-3412,VC,2470,F,TRANSPORT IKG W/O PERMIT,"16 MO,2,3 YRS OR F","16 MO,2,3 YRS OR F",no,no,no,yes,VEH 2478: a PC 1170(h) felony.
+vc-3414,VC,2472(a),F,UNLIC INTRSTATE TRNSP IKG,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,VEH 2478: a PC 1170(h) felony.
+vc-3416,VC,2472(b),F,UNLIC TRNSP KTCHN GRS OOS,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,VEH 2478: a PC 1170(h) felony.
+vc-3417,VC,2474,F,STEAL/ETC KITCHEN GREASE,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,VEH 2478: a PC 1170(h) felony.
+vc-3419,VC,2476,F,POSS OF INEDIBLE KTCH GRS,"16 MO,2,3 YRS","16 MO,2,3 YRS",yes,yes,no,yes,VEH 2478: a PC 1170(h) felony.
+wi-530,WI,11054,F,FALSE ELIGIBLE STATEMENT,"2,3,4 YRS","2,3,4 YRS",no,no,no,yes,PC 126: a PC 1170(h) felony.
+wi-534,WI,11483,F,OBTAIN AID BY FRAUD,"16 MO,2,3 YRS OR J","16 MO,2,3 YRS OR J",yes,yes,no,yes,WIC 10980: a PC 1170(h) felony.
+cc-741,CC,25110,M,OFR/SELL UNQUALIF SECURTY,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-743,CC,25232.2(a),M,SUSP CERT WRK W/O CONSENT,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-745,CC,25235(a),M,EMPLY DVC/ETC TO DEFRAUD,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-749,CC,25235(c),M,PRINCIPLE FOR OWN ACCOUNT,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-751,CC,25235(d),M,ADVSR ENGAGE FRAUDULENT,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-753,CC,25235(e),M,ADVSR UNLAW REPRESENTATN,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-700,CC,25401,M,SEL/BUY SECURITY BY FRAUD,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-755,CC,25404(a),M,ALTER FLS ENTRY TO IMPEDE,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+pc-3008,PC,27500(b),M,SELL/ETC F/ARM:PROHIB CLS,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 27590: if filed as a felony, a PC 1170(h) felony."
+pc-3162,PC,27505(a),M,SELL/LOAN/TRNSF F/ARM MNR,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 27590: if filed as a felony, a PC 1170(h) felony."
+pc-3160,PC,27515,M,SELL/LOAN F/ARM NONPRCHSR,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 27590: if filed as a felony, a PC 1170(h) felony."
+pc-3087,PC,27585(a),M,IMPRT/TRNSP F/ARM INTO ST,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 27590: if filed as a felony, a PC 1170(h) felony."
+bp-1540,BP,7737(a),M,FUNERAL EST VIOL TRUST,1-180 DA JAIL,1-180 DA JAIL,yes,yes,no,yes,"BPC 7739: if filed as a felony, a PC 1170(h) felony."
+cc-747,CC,25235(b),M,ENGAGE PRACT TO DEFRAUD,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-757,CC,25404(b),M,UNTRUE STATEMNT COMMISSNR,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 25540: if filed as a felony, a PC 1170(h) felony."
+cc-704,CC,31110,M,UNLAWF FRANCHISE SALE/ETC,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 31410: if filed as a felony, a PC 1170(h) felony."
+cc-708,CC,31201,M,FALS/ETC STATEMNT:FRNCHSE,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 31410: if filed as a felony, a PC 1170(h) felony."
+cc-709,CC,31202,M,UNTRUE DSCLSR STATEMNT,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 31410: if filed as a felony, a PC 1170(h) felony."
+cc-711,CC,31203,M,VIOL COMMSSNR ORD FRNCHS,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 31410: if filed as a felony, a PC 1170(h) felony."
+cc-713,CC,31204(a),M,ALTER/ETC RCRD/ETC IMPEDE,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 31410: if filed as a felony, a PC 1170(h) felony."
+cc-715,CC,31204(b),M,UNTRUE STMNT DUR INVESTIG,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"CORP 31410: if filed as a felony, a PC 1170(h) felony."
+ci-769,CI,1695.6(b)(2),M,RCRD INSTRUMNT CONVEYANCE,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 1695.8: if filed as a felony, a PC 1170(h) felony."
+ci-771,CI,1695.6(b)(3),M,TRANSFER INTEREST W/O NTC,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 1695.8: if filed as a felony, a PC 1170(h) felony."
+ci-773,CI,1695.6(b)(4),M,TRANSFER/ENCMBR W/O NTC,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 1695.8: if filed as a felony, a PC 1170(h) felony."
+ci-1360,CI,1812.116(c)(2),M,WITHDRAW MONEY REQUEST,1-180 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 1812.125: if filed as a felony, a PC 1170(h) felony; the misdemeanor term is up to one year."
+ci-764,CI,2945.4(a),M,CLAIM/ETC FEE BFR FORCLSR,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+ci-1511,CI,2945.4(b),M,CLM/ETC FEE+10 PCT FRCLSR,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+ci-777,CI,2945.4(c),M,TAKE WAGE/LIEN FOR COMPNS,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+ci-779,CI,2945.4(d),M,RCV CONSIDERATN 3RD PRTY,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+ci-781,CI,2945.4(e),M,ACQUIRE INTEREST FORCLSR,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+ci-783,CI,2945.4(f),M,TAKE POA FROM OWNER,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+ci-1416,CI,2945.4(g),M,FORECLOSE:INDUCE CONTRACT,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+ci-785,CI,2945.4(h),M,AGREE ASSIST OWNR FORCLSR,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"CIV 2945.7: if filed as a felony, a PC 1170(h) felony."
+hn-2423,HN,655(f),M,NEG USE WATERCRAFT UI:INJ,90-365 DA JAIL,90-365 DA JAIL,yes,yes,no,yes,"HNC 668: if filed as a felony, a PC 1170(h) felony."
+hn-3314,HN,656.2,M,FLR FURN INFO AFTR ACCDT,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"HNC 668: if filed as a felony, a PC 1170(h) felony."
+hn-3315,HN,656.3,M,FLR FURN INFO ACC CS DTH,1-365 DA JAIL OR F,1-365 DA JAIL OR F,yes,yes,no,yes,"HNC 668: if filed as a felony, a PC 1170(h) felony."
+hs-1971,HS,11173(a),M,OBTAIN CNTL SUB BY FRAUD,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"HSC 11371.1: if filed as a felony, a PC 1170(h) felony."
+hs-2008,HS,11173(d),M,FALSE LABEL ON CNTL SUB,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"HSC 11371.1: if filed as a felony, a PC 1170(h) felony."
+hs-2838,HS,12677,M,POSS FIREWORKS W/O PERMIT,1-180 DA JAIL OR F,1-180 DA JAIL OR F,yes,yes,no,yes,"HSC 12700: if filed as a felony, a PC 1170(h) felony."
+pc-3031,PC,25100(a),M,CRIM STORE F/ARM:1ST DEG,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 25110: if filed as a felony, a PC 1170(h) felony."
+pc-2946,PC,29650,M,MINOR ILL POSS LIVE AMMO,1-180 DA JAIL,1-180 DA JAIL,yes,yes,no,yes,"PC 29700: if filed as a felony, a PC 1170(h) felony."
+pc-3113,PC,30720(a),M,FAIL RELINQUISH SKS RIFLE,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 30725: if filed as a felony, a PC 1170(h) felony."
+pc-2264,PC,334(a),M,HIDDEN DEVICE TO DEFRAUD,1-180 DA JAIL,1-180 DA JAIL,yes,yes,no,yes,"PC 489: if filed as a felony, a PC 1170(h) felony."
+pc-3685,PC,423.2(a),M,VIOLENCE/ETC:REP HLTH SVS,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 423.3: if filed as a felony, a PC 1170(h) felony."
+pc-3686,PC,423.2(b),M,FORCE ON PRSN:PLCE WRSHIP,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 423.3: if filed as a felony, a PC 1170(h) felony."
+pc-912,PC,571(a),M,UNLAWFUL SUBLEASE OF VEH,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"PC 570: if filed as a felony, a PC 1170(h) felony."
+vc-3413,VC,2472(a),M,UNLIC INTRSTATE TRNSP IKG,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"VEH 2478: if filed as a felony, a PC 1170(h) felony."
+vc-3415,VC,2472(b),M,UNLIC TRNSP KTCHN GRS OOS,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"VEH 2478: if filed as a felony, a PC 1170(h) felony."
+vc-3389,VC,2474,M,STEAL/ETC KITCHEN GREASE,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"VEH 2478: if filed as a felony, a PC 1170(h) felony."
+vc-3418,VC,2476,M,POSS OF INEDIBLE KTCH GRS,1-365 DA JAIL,1-365 DA JAIL,yes,yes,no,yes,"VEH 2478: if filed as a felony, a PC 1170(h) felony."
+wi-532,WI,11483,M,OBTAIN AID BY FRAUD,1-180 DA JAIL,1-180 DA JAIL,yes,yes,no,yes,"WIC 10980: if filed as a felony, a PC 1170(h) felony."
+pc-2525,PC,32,M,ACCESSORY:PER 33 PC,1-365 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"PC 33: a wobbler (county jail is an alternative); if filed as a felony, a PC 1170(h) felony."
+bp-1450,BP,17550.14(a),M,TRAVEL SVS FAIL REIMBURSE,1-365 DA JAIL OR F,1-365 DA JAIL OR F,no,yes,no,yes,"BPC 17550.19: a wobbler (county jail is an alternative); if filed as a felony, a PC 1170(h) felony."
+pc-3195,PC,29610(a),M,MNR POSS HANDGUN,1-180 DA JAIL,1-180 DA JAIL,no,yes,no,yes,"PC 29700: a wobbler (county jail is an alternative); if filed as a felony, a PC 1170(h) felony."
+ci-1315,CI,1812.116(b),M,FL DEP FUNDS TRUST ACCNT,1-180 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"CIV 1812.125: a wobbler (county jail is an alternative); if filed as a felony, a PC 1170(h) felony; the misdemeanor term is up to one year."
+ci-1317,CI,1812.116(c)(1),M,WITHDRAW/ENCMBR TRST ACCT,1-180 DA JAIL,1-365 DA JAIL,no,yes,no,yes,"CIV 1812.125: a wobbler (county jail is an alternative); if filed as a felony, a PC 1170(h) felony; the misdemeanor term is up to one year."

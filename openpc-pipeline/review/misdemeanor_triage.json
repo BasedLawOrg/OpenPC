@@ -1,0 +1,2917 @@
+{
+ "_readme": [
+  "Readings of the rows tools/misdemeanor_diff.py flags, copied into review/misdemeanor_diff.csv. The tool reads this file and never writes it.",
+  "fix = the statute text contradicts the row; fixed = that, and corrected in data/corrections.json; attorney = turns on judgment; ok = the row is right.",
+  "Read on 2026-12-22 against the leginfo export of 2026-11-30. The rows marked fixed were approved by the attorney and corrected the same day."
+ ],
+ "rows": {
+  "bp-1319": {
+   "reading": "ok",
+   "note": "Read against BPC|12024.3. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1320": {
+   "reading": "ok",
+   "note": "Read against BPC|7159. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1336": {
+   "reading": "ok",
+   "note": "Read against BPC|17522. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1348": {
+   "reading": "ok",
+   "note": "Read against BPC|7159. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1355": {
+   "reading": "ok",
+   "note": "Read against BPC|22180. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1356": {
+   "reading": "ok",
+   "note": "Read against BPC|22179. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1371": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 6126(a): county jail up to one year."
+  },
+  "bp-1382": {
+   "reading": "ok",
+   "note": "Read against BPC|9884.76. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1385": {
+   "reading": "ok",
+   "note": "Read against BPC|21608. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1420": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 4935: county jail up to one year."
+  },
+  "bp-1422": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 3120: 10 days to one year."
+  },
+  "bp-1428": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7587.13 punishes violating any other provision of the chapter: county jail up to one year, a fine up to $1,000, or both. The fines in 7587.9 are administrative ones the director assesses. Shown with the criminal penalty. Decided by the attorney 2026-12-22."
+  },
+  "bp-1434": {
+   "reading": "ok",
+   "note": "Read against BPC|5536. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-1436": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 25617: up to six months."
+  },
+  "bp-1450": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "bp-1489": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2558: 10 days to one year."
+  },
+  "bp-1569": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2558: 10 days to one year."
+  },
+  "bp-1572": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2315(a): 60 to 180 days."
+  },
+  "bp-1589": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7739: county jail up to six months, or PC 1170(h)."
+  },
+  "bp-1590": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7739: county jail up to six months, or PC 1170(h)."
+  },
+  "bp-1591": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7739: county jail up to six months, or PC 1170(h)."
+  },
+  "bp-1592": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7739: county jail up to six months, or PC 1170(h)."
+  },
+  "bp-1593": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7739: county jail up to six months, or PC 1170(h)."
+  },
+  "bp-1633": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 22974.3(a)(2): county jail up to one year."
+  },
+  "bp-1920": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2315(a): 60 to 180 days."
+  },
+  "bp-1973": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 4324(a): county jail up to one year, or PC 1170(h)."
+  },
+  "bp-2386": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 22981: county jail up to one year."
+  },
+  "bp-2387": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2388": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2389": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2390": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2391": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2392": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2393": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2394": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2395": {
+   "reading": "ok",
+   "note": "Read against BPC|25612.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2436": {
+   "reading": "ok",
+   "note": "Read against BPC|25617. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-2437": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. \"Let minor drink\" is BPC 25658(d), a fine. Subdivision (c), the cited one, is furnishing that causes injury: six months to one year. Decided by the attorney 2026-12-22."
+  },
+  "bp-3": {
+   "reading": "ok",
+   "note": "Read against BPC|25617. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-3266": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7587.13 punishes violating any other provision of the chapter: county jail up to one year, a fine up to $1,000, or both. The fines in 7587.9 are administrative ones the director assesses. Shown with the criminal penalty. Decided by the attorney 2026-12-22."
+  },
+  "bp-3291": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7587.13 punishes violating any other provision of the chapter: county jail up to one year, a fine up to $1,000, or both. The fines in 7587.9 are administrative ones the director assesses. Shown with the criminal penalty. Decided by the attorney 2026-12-22."
+  },
+  "bp-3292": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7587.13 punishes violating any other provision of the chapter: county jail up to one year, a fine up to $1,000, or both. The fines in 7587.9 are administrative ones the director assesses. Shown with the criminal penalty. Decided by the attorney 2026-12-22."
+  },
+  "bp-3293": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7587.13 punishes violating any other provision of the chapter: county jail up to one year, a fine up to $1,000, or both. The fines in 7587.9 are administrative ones the director assesses. Shown with the criminal penalty. Decided by the attorney 2026-12-22."
+  },
+  "bp-3294": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7587.13 punishes violating any other provision of the chapter: county jail up to one year, a fine up to $1,000, or both. The fines in 7587.9 are administrative ones the director assesses. Shown with the criminal penalty. Decided by the attorney 2026-12-22."
+  },
+  "bp-3551": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2799: 10 days to one year."
+  },
+  "bp-3561": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2799: 10 days to one year."
+  },
+  "bp-4383": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 25617: up to six months."
+  },
+  "bp-5": {
+   "reading": "ok",
+   "note": "Read against BPC|25617. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-555": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2052(a): county jail up to one year, or PC 1170(h)."
+  },
+  "bp-606": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 6787: a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in 6788 covers only disaster-repair work."
+  },
+  "bp-607": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 6787: a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in 6788 covers only disaster-repair work."
+  },
+  "bp-612": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2315(a): 60 to 180 days."
+  },
+  "bp-621": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 7027.1: a misdemeanor with no stated term, so PC 19 applies: up to six months. The $700-$1,000 fine is in addition."
+  },
+  "bp-686": {
+   "reading": "ok",
+   "note": "Read against BPC|1701. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "bp-829": {
+   "reading": "ok",
+   "note": "Read against BPC|1701. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-522": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-523": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-524": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-701": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. A misdemeanor row showing the prison term. CORP 25540(b): a PC 1170(h) felony with no jail option, so PC 18(b) allows up to one year. Decided by the attorney 2026-12-22."
+  },
+  "cc-717": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-718": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-720": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-722": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-724": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "cc-725": {
+   "reading": "ok",
+   "note": "Read against CORP|2251. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "ci-1313": {
+   "reading": "ok",
+   "note": "Read against CIV|1812.125. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "ci-765": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. CIV 3070(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "ci-823": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. CIV 1798.56: county jail up to one year."
+  },
+  "ec-1735": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. EDC 44810: county jail up to one year."
+  },
+  "ec-1736": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. EDC 44811: county jail up to one year."
+  },
+  "ec-1742": {
+   "reading": "ok",
+   "note": "Read against EDC|32210. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "el-3773": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18302(b)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3774": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18302(b)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3775": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18302(b)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3776": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18302(b)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3778": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18370(a)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3779": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18370(a)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3780": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18370(a)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3781": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18370(a)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3782": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18370(c)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3783": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18370(c)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3784": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18370(c)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3799": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3801": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3803": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18560.1(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3804": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18108.1(a): up to six months."
+  },
+  "el-3805": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 2266(a): county jail up to one year."
+  },
+  "el-3806": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18002(a) has the same penalty wording as the ten election rows kept at FINE: a fine or PC 1170(h), with no county-jail term. Decided by the attorney 2026-12-22."
+  },
+  "el-3812": {
+   "reading": "ok",
+   "note": "Read against ELEC|18103. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "el-3813": {
+   "reading": "ok",
+   "note": "Read against ELEC|18103. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "el-3814": {
+   "reading": "ok",
+   "note": "Read against ELEC|18103. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "el-3815": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18104: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3816": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18105: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3819": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18108(a): up to six months, or up to one year if willful. Shown the same way as 18108.5(a)."
+  },
+  "el-3820": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18108.1(a): up to six months."
+  },
+  "el-3821": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18108.1(b): county jail up to one year."
+  },
+  "el-3822": {
+   "reading": "ok",
+   "note": "Read against ELEC|18108.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "el-3824": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18109(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3825": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18109(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3832": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3833": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18202: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3834": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3835": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3838": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18301: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3839": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18304(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3844": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18350(a)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3845": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18350(a)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3846": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18371(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3847": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18380(a)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3848": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18380(a)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3849": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18380(a)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3850": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18380(a)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3851": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18390: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3852": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3854": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18401: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3879": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18562(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3880": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18562(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3881": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18562(c): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3882": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18562.5(b)(1): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3883": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18562.5(b)(2): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3884": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18562.5(b)(3): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3885": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18563: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3891": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18107.5(b): county jail up to one year, or PC 1170(h)."
+  },
+  "el-3896": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18569 (aiding): county jail for six months, or state prison for 16 months, 2 or 3 years. No fine."
+  },
+  "el-3898": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18569 (aiding): county jail for six months, or state prison for 16 months, 2 or 3 years. No fine."
+  },
+  "el-3900": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3902": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3904": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3906": {
+   "reading": "ok",
+   "note": "Decided by the attorney 2026-12-22: keep FINE. The section allows a fine or PC 1170(h) and names no county-jail term; PC 18(b) would arguably allow up to one year."
+  },
+  "el-3908": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18570(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3909": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18570(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3910": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18571: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3913": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18574: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3918": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18600(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3919": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18600(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3920": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18600(c): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3921": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18601: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3922": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18602: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3924": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18610: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3925": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18612: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3926": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18614: county jail up to one year, or PC 1170(h)."
+  },
+  "el-3937": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18650: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3942": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18670: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "el-3945": {
+   "reading": "ok",
+   "note": "Read against ELEC|18700. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "el-869": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. ELEC 18302(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "fa-1390": {
+   "reading": "ok",
+   "note": "Read against FAC|18932. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "fa-3642": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FAC 35281: 10 to 90 days."
+  },
+  "fa-3643": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FAC 35281: 10 to 90 days."
+  },
+  "fa-3644": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FAC 35281: 10 to 90 days."
+  },
+  "fg-4000": {
+   "reading": "ok",
+   "note": "Read against FGC|12009. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "fg-4018": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(b)(6) (section 10500): county jail up to one year."
+  },
+  "fg-4021": {
+   "reading": "ok",
+   "note": "Read against FGC|12012.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "fg-4023": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(b)(6) (section 10500): county jail up to one year."
+  },
+  "fg-4073": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12006: county jail up to one year."
+  },
+  "fg-4085": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+  },
+  "fg-4086": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+  },
+  "fg-4087": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+  },
+  "fg-4088": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(a), the general penalty: up to six months. No section sets a longer term for 5517."
+  },
+  "fg-4094": {
+   "reading": "ok",
+   "note": "Read against FGC|2009. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "fg-4101": {
+   "reading": "ok",
+   "note": "Read against FGC|12012.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "fg-4112": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(b)(5) (first violation of 8670): county jail up to one year."
+  },
+  "fg-4117": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12007 (each violation of 6400): county jail up to one year."
+  },
+  "fg-4468": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(b)(6) (section 10500): county jail up to one year."
+  },
+  "fg-5078": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The row is blank. FGC 12008(b) (section 3511): county jail up to one year."
+  },
+  "fg-5084": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(c) (section 3503.5): up to six months. FGC 12010 sets a higher term for some listed birds."
+  },
+  "fg-5085": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12002(a): up to six months."
+  },
+  "gc-3777": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. GOV 6218.01(a)(2): county jail up to one year, or PC 1170(h)."
+  },
+  "hn-1149": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HNC 571: up to six months."
+  },
+  "hn-3302": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HNC 668(b)(4): a violation of 652.5 is an infraction, fine up to $100. Decided by the attorney 2026-12-22."
+  },
+  "hn-3303": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HNC 654.5: up to 30 days on a first conviction."
+  },
+  "hs-1334": {
+   "reading": "ok",
+   "note": "Read against HSC|1569.40. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-1555": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 112935: county jail up to one year."
+  },
+  "hs-1582": {
+   "reading": "ok",
+   "note": "Read against HSC|7055. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-1862": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11594: the drug-offender registration requirement has been terminated. Decided by the attorney 2026-12-22."
+  },
+  "hs-1879": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11550(a): not more than one year. The 90-day minimum is gone."
+  },
+  "hs-1881": {
+   "reading": "ok",
+   "note": "Read against HSC|11364.7. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-1889": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11374, the Division 10 default: 15 to 180 days."
+  },
+  "hs-1922": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11374, the Division 10 default: 15 to 180 days."
+  },
+  "hs-1929": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11374, the Division 10 default: 15 to 180 days."
+  },
+  "hs-1938": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11374: 15 to 180 days."
+  },
+  "hs-1948": {
+   "reading": "ok",
+   "note": "Read against HSC|11377. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-1964": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11374, the Division 10 default: 15 to 180 days."
+  },
+  "hs-1970": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11374, the Division 10 default: 15 to 180 days."
+  },
+  "hs-1975": {
+   "reading": "ok",
+   "note": "Read against HSC|11377. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-1977": {
+   "reading": "ok",
+   "note": "Read against HSC|11350. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-1985": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11391: county jail up to one year, or state prison."
+  },
+  "hs-1989": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11374, the Division 10 default: 15 to 180 days."
+  },
+  "hs-1990": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11350(a): county jail up to one year; a felony only with a listed prior or a sex-registration offense. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "hs-1997": {
+   "reading": "ok",
+   "note": "Read against HSC|11357. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-2000": {
+   "reading": "ok",
+   "note": "Read against HSC|11362.4. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-2002": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "hs-2838": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 12700(a): county jail up to one year."
+  },
+  "hs-2887": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 12700(a): county jail up to one year."
+  },
+  "hs-2888": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 12700(a): county jail up to one year."
+  },
+  "hs-2896": {
+   "reading": "ok",
+   "note": "Read against HSC|12700. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-3504": {
+   "reading": "ok",
+   "note": "Read against HSC|7055. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-3507": {
+   "reading": "ok",
+   "note": "Read against HSC|13002. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-3531": {
+   "reading": "ok",
+   "note": "Read against HSC|42400.3. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-3541": {
+   "reading": "ok",
+   "note": "Read against HSC|7054. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-3555": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 25191 has two clauses that fit: (b)(5), up to one year (not the driver, unless the driver owns the vehicle or authorized the trip), and (d), up to six months for having no manifest or registration in the driver's possession. Decided by the attorney 2026-12-22."
+  },
+  "hs-3557": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 25191 has two clauses that fit: (b)(5), up to one year (not the driver, unless the driver owns the vehicle or authorized the trip), and (d), up to six months for having no manifest or registration in the driver's possession. Decided by the attorney 2026-12-22."
+  },
+  "hs-3570": {
+   "reading": "ok",
+   "note": "Read against HSC|120290. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "hs-3574": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 111825(a): county jail up to one year."
+  },
+  "hs-3575": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 111825(a): county jail up to one year."
+  },
+  "hs-3585": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 121705: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "hs-3589": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11107.1(c)(1): a first violation is a plain misdemeanor (up to six months)."
+  },
+  "hs-3605": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 25189.7(b): county jail up to one year, or PC 1170(h)."
+  },
+  "hs-3606": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 25507 is now the business-plan rule. Release reporting is 25510(a), and 25515.3 sets up to one year. Decided by the attorney 2026-12-22."
+  },
+  "hs-3617": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 7103(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in (b) is for licensees."
+  },
+  "hs-3631": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11362.4 sets no penalty for 11362.3(a)(7), and 11362.3 only says what 11362.1 does not permit. VEH 23221(a) and (c): smoking or ingesting cannabis while driving on a highway is an infraction. No source found for a four-day minimum. Decided by the attorney 2026-12-22."
+  },
+  "hs-3641": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 18020.5(a): up to 30 days."
+  },
+  "hs-4200": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 1390(a): county jail up to one year, or PC 1170(h)."
+  },
+  "hs-5783": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HSC 11550(a): not more than one year. The 90-day minimum is gone."
+  },
+  "hs-687": {
+   "reading": "ok",
+   "note": "Read against HSC|103780. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "ic-1421": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. INS 782: county jail up to one year."
+  },
+  "ic-613": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. INS 1633: county jail up to one year."
+  },
+  "ic-819": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. INS 11880(a): county jail up to one year, or PC 1170(h)."
+  },
+  "lc-1321": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. LAB 3700.5: county jail up to one year."
+  },
+  "lc-1323": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. LAB 1175: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "lc-1324": {
+   "reading": "ok",
+   "note": "Read against LAB|1695.7. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "lc-1369": {
+   "reading": "ok",
+   "note": "Read against LAB|1695.7. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "lc-1374": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. LAB 6425(a): county jail up to one year, or state prison for 16 months, 2 or 3 years."
+  },
+  "lc-1388": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. LAB 1175: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "lc-1524": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. LAB 1308.8(b): up to 60 days."
+  },
+  "lc-5047": {
+   "reading": "ok",
+   "note": "Read against LAB|6423. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1114": {
+   "reading": "ok",
+   "note": "Read against PEN|489. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1116": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-1118": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-1120": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-1121": {
+   "reading": "ok",
+   "note": "Read against PEN|489. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-113": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 219.2: county jail up to one year, or state prison."
+  },
+  "pc-1151": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 496e(a) says only \"guilty of a crime\"; (b) adds a fine. With no stated term, PC 19.4 and PC 19 give up to six months. The one-year term is in PC 496(a), a different section. Decided by the attorney 2026-12-22."
+  },
+  "pc-1156": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-1162": {
+   "reading": "ok",
+   "note": "Read against PEN|607. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1176": {
+   "reading": "ok",
+   "note": "Read against PEN|594. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1179": {
+   "reading": "ok",
+   "note": "Read against PEN|594. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1184": {
+   "reading": "ok",
+   "note": "Read against PEN|593e. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1193": {
+   "reading": "ok",
+   "note": "Read against PEN|594. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1206": {
+   "reading": "ok",
+   "note": "Read against PEN|4600. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1208": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 591: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-1232": {
+   "reading": "ok",
+   "note": "Read against PEN|592. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1273": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. People v. Romanowski (2017) 2 Cal.5th 903 applied PC 490.2 to 484e(d) itself: $950 or less is petty theft. Decided by the attorney 2026-12-22."
+  },
+  "pc-1275": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 484i(c): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-1278": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 484e(a) and (b) are grand theft as written, but PC 490.2 makes theft of $950 or less petty theft: up to six months, a felony only with a listed prior. People v. Romanowski (2017) 2 Cal.5th 903 so held for 484e(d); no decision on (a) or (b) was found. Shown as petty theft; the felony rows cover grand theft. Decided by the attorney 2026-12-22."
+  },
+  "pc-1279": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 484i(b) makes this forgery; PC 473(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-1284": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 484e(a) and (b) are grand theft as written, but PC 490.2 makes theft of $950 or less petty theft: up to six months, a felony only with a listed prior. People v. Romanowski (2017) 2 Cal.5th 903 so held for 484e(d); no decision on (a) or (b) was found. Shown as petty theft; the felony rows cover grand theft. Decided by the attorney 2026-12-22."
+  },
+  "pc-1302": {
+   "reading": "ok",
+   "note": "Read against PEN|654.3. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-137": {
+   "reading": "ok",
+   "note": "Read against PEN|243. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-14": {
+   "reading": "ok",
+   "note": "Read against PEN|193. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-140": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 243(d), battery with serious bodily injury: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-141": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 243(d): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-146": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 247.5: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-148": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The statute sets jail but no maximum. PC 19.2 caps county jail for a misdemeanor at one year. Shown with a one-year maximum. Decided by the attorney 2026-12-22."
+  },
+  "pc-1516": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 628: county jail up to one year."
+  },
+  "pc-1518": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 14166: county jail up to one year, or state prison."
+  },
+  "pc-1526": {
+   "reading": "ok",
+   "note": "Read against PEN|496b. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1535": {
+   "reading": "ok",
+   "note": "Read against PEN|537e. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-155": {
+   "reading": "ok",
+   "note": "Read against PEN|241.4. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1646": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1647": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1648": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1649": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1650": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1651": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1653": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1665": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1667": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1668": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1669": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1670": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1671": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1672": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1673": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1674": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1675": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1676": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1681": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 601: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-1682": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 601: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-1684": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1685": {
+   "reading": "ok",
+   "note": "Read against PEN|602.12. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1687": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1688": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1695": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1696": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1697": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1698": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1699": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1700": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1701": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1702": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1704": {
+   "reading": "ok",
+   "note": "Read against PEN|602. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1733": {
+   "reading": "ok",
+   "note": "Read against PEN|627.8. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1743": {
+   "reading": "ok",
+   "note": "Read against PEN|602.11. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1744": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 626.10(i): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-175": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 243.15: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-1757": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 626.9(f)(2)(B): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-1760": {
+   "reading": "ok",
+   "note": "Read against PEN|626.10. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1766": {
+   "reading": "ok",
+   "note": "Read against PEN|597.9. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1777": {
+   "reading": "ok",
+   "note": "Read against PEN|600. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-178": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 245.5(c): county jail up to one year, or state prison."
+  },
+  "pc-1787": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-1804": {
+   "reading": "ok",
+   "note": "Read against PEN|597o. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1830": {
+   "reading": "ok",
+   "note": "Read against PEN|597.9. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1835": {
+   "reading": "ok",
+   "note": "Read against PEN|597.9. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1839": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-1940": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-199": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 11414(a): county jail up to one year."
+  },
+  "pc-2033": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 261.5(d): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2054": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2056": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2058": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2064": {
+   "reading": "ok",
+   "note": "Read against PEN|286. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2066": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2069": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2071": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2073": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2075": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2077": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2079": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2081": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2083": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2085": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2086": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2093": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 286(b)(1): county jail up to one year, or state prison."
+  },
+  "pc-2095": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 289(c): county jail up to one year, or state prison."
+  },
+  "pc-2097": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2103": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2133": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 289.6(h): county jail up to one year, or state prison."
+  },
+  "pc-2136": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2137": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2151": {
+   "reading": "ok",
+   "note": "Read against PEN|314. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2152": {
+   "reading": "ok",
+   "note": "Read against PEN|314. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2153": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 289.6(g): this subdivision is a misdemeanor only, with the PC 19 term of up to six months."
+  },
+  "pc-2164": {
+   "reading": "ok",
+   "note": "Read against PEN|311.9. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2165": {
+   "reading": "ok",
+   "note": "Read against PEN|311.3. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2170": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 311.4(a): county jail up to one year, or state prison."
+  },
+  "pc-2196": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 311.2(c)(1): county jail up to one year, or state prison."
+  },
+  "pc-2217": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 271a: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2222": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 271: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-223": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 76(a)(1): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2230": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 273a(b): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-2235": {
+   "reading": "ok",
+   "note": "Read against PEN|273.65. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2243": {
+   "reading": "ok",
+   "note": "Read against PEN|270.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2263": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 11300-11304 (gambling ships) state no penalty. This row shows a 30-day minimum; its three companions show 1-180. Decided by the attorney 2026-12-22."
+  },
+  "pc-2264": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-2267": {
+   "reading": "ok",
+   "note": "Read against PEN|326.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2303": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 337i: county jail up to one year, or state prison."
+  },
+  "pc-2307": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-2313": {
+   "reading": "ok",
+   "note": "Read against PEN|337k. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2319": {
+   "reading": "ok",
+   "note": "Read against PEN|11311. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2320": {
+   "reading": "ok",
+   "note": "Read against PEN|11311. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2321": {
+   "reading": "ok",
+   "note": "Read against PEN|11311. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2355": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-2356": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 647(l)(1)(A): two days to one year when the person solicited is a minor. A felony under (l)(2) only if the minor is under 16, more than three years younger, or was induced. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-236": {
+   "reading": "ok",
+   "note": "Read against PEN|452. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2362": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-2363": {
+   "reading": "ok",
+   "note": "Read against PEN|653.25. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2397": {
+   "reading": "ok",
+   "note": "Read against PEN|172. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2400": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The statute sets jail but no maximum. PC 19.2 caps county jail for a misdemeanor at one year. Shown with a one-year maximum. Decided by the attorney 2026-12-22."
+  },
+  "pc-2401": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The statute sets jail but no maximum. PC 19.2 caps county jail for a misdemeanor at one year. Shown with a one-year maximum. Decided by the attorney 2026-12-22."
+  },
+  "pc-241": {
+   "reading": "ok",
+   "note": "Read against PEN|457.1. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2444": {
+   "reading": "ok",
+   "note": "Read against PEN|272. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2451": {
+   "reading": "ok",
+   "note": "Read against PEN|4570.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2456": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-2459": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 538d(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term is for badges, in (b)."
+  },
+  "pc-2460": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 530.5(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-247": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 452(a): county jail up to one year, or state prison."
+  },
+  "pc-2498": {
+   "reading": "ok",
+   "note": "Read against PEN|538d. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2510": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 538e(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term is for badges, in (b)."
+  },
+  "pc-2516": {
+   "reading": "ok",
+   "note": "Read against PEN|538e. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2527": {
+   "reading": "ok",
+   "note": "Read against PEN|653f. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2528": {
+   "reading": "ok",
+   "note": "Read against PEN|653f. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2529": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 182(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2530": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 182(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2531": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 182(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2532": {
+   "reading": "ok",
+   "note": "Read against PEN|182. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2535": {
+   "reading": "ok",
+   "note": "Read against PEN|653f. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2536": {
+   "reading": "ok",
+   "note": "Read against PEN|653f. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2556": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 140(a): county jail up to one year, or PC 1170(h) for 2, 3 or 4 years."
+  },
+  "pc-2557": {
+   "reading": "ok",
+   "note": "Read against PEN|14029.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2566": {
+   "reading": "ok",
+   "note": "Read against PEN|153. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-257": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 520 makes extortion a felony. The only misdemeanor is PC 521 (color of official right), with no stated term: up to six months. Decided by the attorney 2026-12-22."
+  },
+  "pc-2570": {
+   "reading": "ok",
+   "note": "Read against PEN|2772. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2572": {
+   "reading": "ok",
+   "note": "Read against PEN|4570. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2575": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-2612": {
+   "reading": "ok",
+   "note": "Read against PEN|148. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2613": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 148(b): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2618": {
+   "reading": "ok",
+   "note": "Read against PEN|148. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-262": {
+   "reading": "ok",
+   "note": "Read against PEN|466. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2631": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 139(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2638": {
+   "reading": "ok",
+   "note": "Read against PEN|417.26. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2665": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 1370.5(a): county jail up to one year, or state prison."
+  },
+  "pc-2670": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 4532(a)(1): county jail up to one year, or state prison."
+  },
+  "pc-2674": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 4532(d)(2): a misdemeanor under this section carries at least 90 days and up to one year."
+  },
+  "pc-2675": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 4536(a): county jail up to one year, or state prison."
+  },
+  "pc-2701": {
+   "reading": "ok",
+   "note": "Read against PEN|246. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2719": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 13304: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-2720": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2721": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2722": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2724": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2732": {
+   "reading": "ok",
+   "note": "Read against PEN|1320. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-274": {
+   "reading": "ok",
+   "note": "Read against PEN|463. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2753": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 95.1: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2760": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 1320.5: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-2763": {
+   "reading": "ok",
+   "note": "Read against PEN|273.6. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2772": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2773": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2774": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2775": {
+   "reading": "ok",
+   "note": "Read against PEN|166. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2776": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 298.1(a): county jail up to one year."
+  },
+  "pc-2811": {
+   "reading": "ok",
+   "note": "Read against PEN|641.3. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2812": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 70.5: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-2843": {
+   "reading": "ok",
+   "note": "Read against PEN|417. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2870": {
+   "reading": "ok",
+   "note": "Read against PEN|29180. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2871": {
+   "reading": "ok",
+   "note": "Read against PEN|29180. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2878": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 417(c): county jail for nine months to one year, or state prison."
+  },
+  "pc-2880": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 171b(a): county jail up to one year, or state prison."
+  },
+  "pc-2908": {
+   "reading": "ok",
+   "note": "Read against PEN|25850. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2911": {
+   "reading": "ok",
+   "note": "Read against PEN|25110. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-2922": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 22610(c)(2): a later violation is a misdemeanor with no stated penalty, so PC 19 applies: up to six months or $1,000. The $50 fine is for the first offense. Approved by the attorney 2026-12-22."
+  },
+  "pc-2946": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 29700(b): a misdemeanor; a felony under (a) only with a prior. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-2951": {
+   "reading": "ok",
+   "note": "Read against PEN|26350. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-299": {
+   "reading": "ok",
+   "note": "Read against PEN|489. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-30": {
+   "reading": "ok",
+   "note": "Read against PEN|151. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-300": {
+   "reading": "ok",
+   "note": "Read against PEN|489. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3002": {
+   "reading": "ok",
+   "note": "Read against PEN|30305. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3012": {
+   "reading": "ok",
+   "note": "Read against PEN|22810. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3013": {
+   "reading": "ok",
+   "note": "Read against PEN|22810. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3014": {
+   "reading": "ok",
+   "note": "Read against PEN|22810. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3015": {
+   "reading": "ok",
+   "note": "Read against PEN|22810. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3018": {
+   "reading": "ok",
+   "note": "Read against PEN|22810. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-303": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-3032": {
+   "reading": "ok",
+   "note": "Read against PEN|25110. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3038": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 171b(a): county jail up to one year, or state prison."
+  },
+  "pc-3045": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 28250(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3046": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 30342(e): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-3047": {
+   "reading": "ok",
+   "note": "Read against PEN|29180. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3048": {
+   "reading": "ok",
+   "note": "Read against PEN|29180. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3049": {
+   "reading": "ok",
+   "note": "Read against PEN|29180. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-305": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-3053": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 171b(a): county jail up to one year, or state prison."
+  },
+  "pc-3054": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 171b(a): county jail up to one year, or state prison."
+  },
+  "pc-3058": {
+   "reading": "ok",
+   "note": "Read against PEN|417. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3060": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-307": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-3074": {
+   "reading": "ok",
+   "note": "Read against PEN|27240. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3085": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 27590(c)(3): for a handgun or centerfire semiautomatic rifle, county jail up to one year or PC 1170(h). The wobbler mark is right. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-3091": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 28250(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3092": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 28250(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3102": {
+   "reading": "ok",
+   "note": "Read against PEN|30314. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3112": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 30363 requires the report but states no penalty, and the article's penalty section, 30365, does not list it. Decided by the attorney 2026-12-22."
+  },
+  "pc-3129": {
+   "reading": "ok",
+   "note": "Read against PEN|29825. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3169": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. PC 17505 says it is \"unlawful\" and names no penalty; PC 19.4 makes a public offense with no stated penalty a misdemeanor, up to six months."
+  },
+  "pc-3170": {
+   "reading": "ok",
+   "note": "Read against PEN|27245. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3192": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 18205(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-3193": {
+   "reading": "ok",
+   "note": "Read against PEN|27590. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3195": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 29700(a)(3): county jail (no stated maximum, so one year under PC 19.2) or PC 1170(h). The wobbler mark is right. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-3197": {
+   "reading": "ok",
+   "note": "Read against PEN|29300. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3199": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 27590(a): a misdemeanor with no stated term, so PC 19 applies: up to six months. Section 27530 is not on the one-year list in (c)."
+  },
+  "pc-3200": {
+   "reading": "ok",
+   "note": "Read against PEN|27590. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3201": {
+   "reading": "ok",
+   "note": "Read against PEN|27590. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-323": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-3236": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 412 (applied by 414): 30 days to one year."
+  },
+  "pc-3238": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 727 tells officers to arrest people who do not disperse. The offense is PC 409 or 416. Decided by the attorney 2026-12-22."
+  },
+  "pc-3251": {
+   "reading": "ok",
+   "note": "Read against PEN|148.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3254": {
+   "reading": "ok",
+   "note": "Read against PEN|148.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3255": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 302(a): county jail up to one year."
+  },
+  "pc-3261": {
+   "reading": "ok",
+   "note": "Read against PEN|653t. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3263": {
+   "reading": "ok",
+   "note": "Read against PEN|148.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3265": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 148.1(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3273": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 148.5(f) applies the section to lost or stolen firearm reports: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-3279": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3284": {
+   "reading": "ok",
+   "note": "Read against PEN|148.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-33": {
+   "reading": "ok",
+   "note": "Read against PEN|399. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-348": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Theft of $950 or less is petty theft, up to six months (PC 490); the felony needs a higher value or a prior. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-3491": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. PC 369h makes this a public nuisance, and PC 372 makes maintaining a public nuisance a misdemeanor; PC 19 sets up to six months."
+  },
+  "pc-350": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 490.4(b)(1), (2): a felony only with two or more occasions in 12 months totaling over $950. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-352": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 490.4(b)(1), (2): a felony only with two or more occasions in 12 months totaling over $950. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-3530": {
+   "reading": "ok",
+   "note": "Read against PEN|374.7. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3534": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 374.8(b): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-355": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 490.4(b)(1), (2): a felony only with two or more occasions in 12 months totaling over $950. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-3588": {
+   "reading": "ok",
+   "note": "Read against PEN|368. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3646": {
+   "reading": "ok",
+   "note": "Read against PEN|372.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3653": {
+   "reading": "ok",
+   "note": "Read against PEN|374.2. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3659": {
+   "reading": "ok",
+   "note": "Read against PEN|365.7. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3678": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 422.6(c): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3679": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 422.6(c): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-368": {
+   "reading": "ok",
+   "note": "Read against PEN|499c. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3685": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-3686": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-3687": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 423.3: county jail up to one year."
+  },
+  "pc-3688": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 423.3: county jail up to one year."
+  },
+  "pc-370": {
+   "reading": "ok",
+   "note": "Read against PEN|499c. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-371": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 499c(c): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3726": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 632.6(a): county jail up to one year, or state prison."
+  },
+  "pc-3731": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 637.1 and 637: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3742": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 637: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-3749": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3750": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3751": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3753": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3754": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3758": {
+   "reading": "ok",
+   "note": "Read against PEN|636.6. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-3759": {
+   "reading": "ok",
+   "note": "Read against PEN|636.6. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-379": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-380": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-381": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-383": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-385": {
+   "reading": "ok",
+   "note": "Read against PEN|463. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-392": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-401": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-4010": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. PC 653r makes selling, or possessing for sale, a species covered by 653p a misdemeanor; PC 19 sets up to six months. The first review missed 653r."
+  },
+  "pc-402": {
+   "reading": "ok",
+   "note": "Read against PEN|459.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-4124": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-4133": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 978.5 authorizes a bench warrant. The offense of failing to appear is PC 1320 or 853.7. Decided by the attorney 2026-12-22."
+  },
+  "pc-4134": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 186.28(a): county jail up to one year, or PC 1170(h)."
+  },
+  "pc-4393": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 601: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-4426": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-4430": {
+   "reading": "ok",
+   "note": "Read against PEN|290.018. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-472": {
+   "reading": "ok",
+   "note": "Read against PEN|473. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-476": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 115.25(a) alone is an infraction (b). The misdemeanor, up to one year, is (c): serious injury or death. Decided by the attorney 2026-12-22."
+  },
+  "pc-479": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 470b: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-481": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 474: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-482": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 481.1(a): county jail up to one year, or state prison."
+  },
+  "pc-497": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 476a(b): checks totaling $950 or less, county jail only; a felony only with a listed prior. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-539": {
+   "reading": "ok",
+   "note": "Read against PEN|532a. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-545": {
+   "reading": "ok",
+   "note": "Read against PEN|532a. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-575": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "pc-5778": {
+   "reading": "ok",
+   "note": "Read against PEN|647. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-5781": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Theft of $950 or less is petty theft, up to six months (PC 490); the felony needs a higher value or a prior. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-581": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 653u(d), (e): a felony only with at least 1,000 articles or a prior. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-584": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Theft of $950 or less is petty theft, up to six months (PC 490); the felony needs a higher value or a prior. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-592": {
+   "reading": "ok",
+   "note": "Read against PEN|529.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-61": {
+   "reading": "ok",
+   "note": "Read against PEN|597.9. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-618": {
+   "reading": "ok",
+   "note": "Read against PEN|332. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-675": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 502.7(d): \"a misdemeanor or a felony\"."
+  },
+  "pc-678": {
+   "reading": "ok",
+   "note": "A lower tier ($950 or less), and the row is already not marked as a wobbler."
+  },
+  "pc-875": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 155.5(a): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "pc-885": {
+   "reading": "ok",
+   "note": "Read against PEN|502. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-893": {
+   "reading": "ok",
+   "note": "Read against PEN|502. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-902": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 538.5: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-903": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 549: county jail up to one year, or PC 1170(h)."
+  },
+  "pc-909": {
+   "reading": "ok",
+   "note": "Read against PEN|551. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-911": {
+   "reading": "ok",
+   "note": "Read against PEN|551. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-917": {
+   "reading": "ok",
+   "note": "Read against PEN|484b. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-927": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 532a(4): up to six months; a felony only with a fictitious name or a false identity. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "pc-933": {
+   "reading": "ok",
+   "note": "Read against PEN|502. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-947": {
+   "reading": "ok",
+   "note": "Read against PEN|476a. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-951": {
+   "reading": "ok",
+   "note": "A lower tier ($950 or less), and the row is already not marked as a wobbler."
+  },
+  "pc-96": {
+   "reading": "ok",
+   "note": "Read against PEN|241. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-97": {
+   "reading": "ok",
+   "note": "Read against PEN|243. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pc-972": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 550(c)(2)(B): $950 or less is up to six months. The row says \"-$950\"."
+  },
+  "pr-5046": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The row is blank. PRC 4021: a misdemeanor with no stated term (PC 19)."
+  },
+  "pu-1379": {
+   "reading": "ok",
+   "note": "Read against PUC|5411.3. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pu-2411": {
+   "reading": "ok",
+   "note": "Read against PUC|21407.6. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "pu-2749": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PUC 21019: up to six months."
+  },
+  "rt-1443": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. RTC 30149: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "rt-1549": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. RTC 34016(d): a fine only."
+  },
+  "rt-1550": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. RTC 34016(e): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term in (b) is for refusing an inspection."
+  },
+  "rt-3974": {
+   "reading": "ok",
+   "note": "Read against RTC|30471. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "sh-1660": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. SHC 27174.2: county jail up to one year."
+  },
+  "sh-4144": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. SHC 225.5(a) says \"no person shall\" and states no penalty. For rest-area rule violations, SHC 225(c) and VEH 22520.6 make a first violation an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-1168": {
+   "reading": "ok",
+   "note": "Read against VEH|42002.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-1169": {
+   "reading": "ok",
+   "note": "Read against VEH|42002.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-1304": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(a) and 42002: up to six months."
+  },
+  "vc-1543": {
+   "reading": "ok",
+   "note": "Read against VEH|11500. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-1571": {
+   "reading": "ok",
+   "note": "Read against VEH|11500. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2409": {
+   "reading": "ok",
+   "note": "Read against VEH|23550. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2412": {
+   "reading": "ok",
+   "note": "Read against VEH|23550. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2413": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 21200.5: a fine of up to $250, no jail."
+  },
+  "vc-2414": {
+   "reading": "ok",
+   "note": "Read against VEH|23550. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2416": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Its own text caps the fine at $250; 40000.13(c) lists the bicycle section, 21200.5, but not this one. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-2419": {
+   "reading": "ok",
+   "note": "Read against VEH|23550. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2424": {
+   "reading": "ok",
+   "note": "Read against VEH|23550. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2425": {
+   "reading": "ok",
+   "note": "Read against VEH|23550. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2430": {
+   "reading": "ok",
+   "note": "Read against VEH|23550. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2596": {
+   "reading": "ok",
+   "note": "Read against VEH|10501. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-2603": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.7 and 42002: up to six months."
+  },
+  "vc-2616": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 2800.2(a): county jail for six months to one year, or state prison."
+  },
+  "vc-296": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The statute sets jail but no maximum. PC 19.2 caps county jail for a misdemeanor at one year. Shown with a one-year maximum. Decided by the attorney 2026-12-22."
+  },
+  "vc-3297": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 14601(b)(1): five days to six months."
+  },
+  "vc-3298": {
+   "reading": "ok",
+   "note": "Read against VEH|23109. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-3322": {
+   "reading": "ok",
+   "note": "Read against VEH|21651. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-3326": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 14601.2(d)(1): 10 days to six months."
+  },
+  "vc-3328": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 14601.3(e)(1): 30 days on a first conviction (180 on a repeat)."
+  },
+  "vc-3346": {
+   "reading": "ok",
+   "note": "Read against VEH|35551. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-3349": {
+   "reading": "ok",
+   "note": "Read against VEH|14601.4. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-3353": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 38320(c): a fine only."
+  },
+  "vc-3359": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 31404: a misdemeanor with no stated term, so PC 19 applies: up to six months. The $1,000 fine is in addition."
+  },
+  "vc-3360": {
+   "reading": "ok",
+   "note": "Read against VEH|42002. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-3364": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34506 and 42002: up to six months."
+  },
+  "vc-3384": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 23112.5(b): a mandatory fine, no jail."
+  },
+  "vc-3389": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "vc-3410": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 2468(c)(1): up to 30 days on a first offense (six months from the third)."
+  },
+  "vc-3411": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 2468(c)(1): up to 30 days on a first offense (six months from the third)."
+  },
+  "vc-3413": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "vc-3415": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "vc-3418": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The felony needs something the row does not include: a higher value, a prior, an injury, or an added intent. A lower tier is not marked as a wobbler. Decided by the attorney 2026-12-22."
+  },
+  "vc-3421": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 2800.3(a): up to one year, with no minimum jail term."
+  },
+  "vc-3436": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 10752(c): county jail for 90 days to one year, or PC 1170(h)."
+  },
+  "vc-3440": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 10803(b): county jail up to one year, or PC 1170(h)."
+  },
+  "vc-3467": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-3469": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-3470": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-3471": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-3473": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 14602.7(f)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "vc-3474": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 14602.8(g)(4): a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "vc-3475": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 14610.7: a misdemeanor with no stated term, so PC 19 applies: up to six months."
+  },
+  "vc-3480": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-3484": {
+   "reading": "ok",
+   "note": "Read against VEH|42002. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-3486": {
+   "reading": "ok",
+   "note": "Read against VEH|21464. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-3488": {
+   "reading": "ok",
+   "note": "Read against VEH|21464. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-421": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 10851(a): county jail up to one year, or PC 1170(h)."
+  },
+  "vc-4242": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 42002: up to six months."
+  },
+  "vc-4243": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 42002: up to six months."
+  },
+  "vc-4245": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. 40000.18 lists only subdivision (b) of 31401; driving without the certificate is still a misdemeanor under (b). Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-4284": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-4288": {
+   "reading": "ok",
+   "note": "Read against VEH|34501.3. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-4289": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34501.3(c): a fine only for (a)(2)."
+  },
+  "vc-4303": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34661: up to three months."
+  },
+  "vc-4304": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34661: up to three months."
+  },
+  "vc-4305": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34661: up to three months."
+  },
+  "vc-4306": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34661: up to three months."
+  },
+  "vc-4307": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34690: up to three months."
+  },
+  "vc-4308": {
+   "reading": "ok",
+   "note": "Read against VEH|35551.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-4309": {
+   "reading": "ok",
+   "note": "Read against VEH|35551.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-4310": {
+   "reading": "ok",
+   "note": "Read against VEH|35551.5. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-4312": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as a misdemeanor. The limits apply to loads moved under a permit; VEH 35784(a) and (f)(1) punish violating a special permit's terms, fine up to $500 or six months."
+  },
+  "vc-4313": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. VEH 35784.5(a): operating without a permit required by this article, fine up to $500 or six months in county jail. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: 35786(a) is not listed; 35784.5(a) is listed as a misdemeanor."
+  },
+  "vc-4314": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. VEH 35784(f)(1): violating the terms of a special permit, fine up to $500 or six months in county jail. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as a misdemeanor."
+  },
+  "vc-4315": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-4316": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as a misdemeanor, citing VEH 40000.23. VEH 35784(a) and (f)(1) punish violating a special permit's terms, fine up to $500 or six months."
+  },
+  "vc-4317": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. VEH 35784(f)(1): violating the terms of a special permit, fine up to $500 or six months in county jail. 35790 calls this a \"special or annual permit\". Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as a misdemeanor."
+  },
+  "vc-4319": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 38301.3(c): up to 90 days (third offense; earlier ones are infractions)."
+  },
+  "vc-4320": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 38301.5(c): up to 90 days (third offense; earlier ones are infractions)."
+  },
+  "vc-4323": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40001(d): a fine of up to $10,000 only."
+  },
+  "vc-4341": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 23109.1(a): 30 days to six months, or PC 1170(h)."
+  },
+  "vc-4343": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-4344": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34661: up to three months."
+  },
+  "vc-4345": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34661: up to three months."
+  },
+  "vc-4346": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34661: up to three months."
+  },
+  "vc-447": {
+   "reading": "ok",
+   "note": "Read against VEH|4463. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-448": {
+   "reading": "ok",
+   "note": "Read against VEH|42002. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-4706": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Condition 2 of the Caltrans permit conditions (December 2025) also requires carrying the permit, so the same conduct may be charged under 35784(a) as a misdemeanor. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-4925": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-527": {
+   "reading": "ok",
+   "note": "Read against VEH|42002.4. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-795": {
+   "reading": "ok",
+   "note": "Read against VEH|4463. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-796": {
+   "reading": "ok",
+   "note": "Read against VEH|4463. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-797": {
+   "reading": "ok",
+   "note": "Read against VEH|4463. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "vc-803": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(h) and 42002: up to six months, with no minimum."
+  },
+  "vc-804": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(h) and 42002: up to six months, with no minimum."
+  },
+  "vc-805": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(h) and 42002: up to six months, with no minimum."
+  },
+  "vc-806": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(h) and 42002: up to six months, with no minimum."
+  },
+  "vc-807": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(h) and 42002: up to six months, with no minimum."
+  },
+  "vc-808": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(h) and 42002: up to six months, with no minimum."
+  },
+  "vc-809": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(h) and 42002: up to six months, with no minimum."
+  },
+  "vc-816": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 14610.1(b)(2): county jail up to one year, at the court's discretion."
+  },
+  "vc-825": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 13004.1(b)(2): county jail up to one year, at the court's discretion."
+  },
+  "wi-152": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The statute sets jail but no maximum. PC 19.2 caps county jail for a misdemeanor at one year. Shown with a one-year maximum. Decided by the attorney 2026-12-22."
+  },
+  "wi-2573": {
+   "reading": "ok",
+   "note": "Read against WIC|1001.7. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-2655": {
+   "reading": "ok",
+   "note": "Read against WIC|871. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-2667": {
+   "reading": "ok",
+   "note": "Read against WIC|871. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-2668": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. WIC 871(d): a misdemeanor with no stated term, so PC 19 applies: up to six months. The one-year term is in (a) and (c)."
+  },
+  "wi-2731": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. WIC 213 calls this contempt and states no term. PC 166(a)(4) allows up to six months. Decided by the attorney 2026-12-22."
+  },
+  "wi-3601": {
+   "reading": "ok",
+   "note": "Read against WIC|15656. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-3613": {
+   "reading": "ok",
+   "note": "Read against WIC|15630. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-3614": {
+   "reading": "ok",
+   "note": "Read against WIC|15630. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-3720": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. WIC 6603.5 forbids the disclosure but states no penalty, and no other section found gives one. Decided by the attorney 2026-12-22."
+  },
+  "wi-3766": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. WIC 1001.5(a): county jail up to one year, or PC 1170(h)."
+  },
+  "wi-3767": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. WIC 871.5: county jail up to one year, or PC 1170(h)."
+  },
+  "wi-4351": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. WIC 777(a)(2) is the notice procedure for a probation violation that is not a crime. Decided by the attorney 2026-12-22."
+  },
+  "wi-532": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. WIC 10980(c)(1): $950 or less is up to six months, with no felony option; the felony is (c)(2), over $950. Lower tiers are not marked as wobblers; a jail term with no stated maximum shows one year. Decided by the attorney 2026-12-22."
+  },
+  "wi-565": {
+   "reading": "ok",
+   "note": "Read against WIC|10980. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-662": {
+   "reading": "ok",
+   "note": "Attorney decision 2026-12-22: keep. WIC 10980(a): a false statement to obtain or keep aid is a misdemeanor, up to six months."
+  },
+  "wi-682": {
+   "reading": "ok",
+   "note": "Read against WIC|14014. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-792": {
+   "reading": "ok",
+   "note": "Read against WIC|10980. The row is right for what it describes; the tool matched a clause for a different subdivision, value, prior or place, or missed one."
+  },
+  "wi-866": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. The statute sets jail but no maximum. PC 19.2 caps county jail for a misdemeanor at one year. Shown with a one-year maximum. Decided by the attorney 2026-12-22."
+  },
+  "vc-3395": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. 40000.11(b) lists only subdivision (b) of 12515. Missed in the first review. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-817": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. 40000.7(a)(7) lists only (b), (c) and (d) of 4461. Missed in the first review. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: listed as an infraction. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-3365": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. The lists name (b), (d) and (g) of 34501.12, not (e). The DOJ label describes an older version of (e). Missed in the first review. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-4340": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.1 makes a Vehicle Code violation an infraction unless listed otherwise. This one is not on the misdemeanor lists (VEH 40000.5-40000.77) and no other section found gives it a jail term. 40000.15 lists (g), (j), (k), (l) and (m) of 22658, not (n). Missed in the first review. Judicial Council Uniform Bail and Penalty Schedules, 2026 edition: not listed. Relabeled as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "vc-4238": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 28150(c): a violation of (a) is an infraction. The misdemeanor in (d) is for (b) with four or more devices. Decided by the attorney 2026-12-22."
+  },
+  "vc-4239": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 28150(c)-(d): (b) is a misdemeanor only with four or more devices. The infraction row for (b) is already in the app. Decided by the attorney 2026-12-22."
+  },
+  "vc-3449": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 11515(g): a violation of (c) is an infraction unless committed with intent to defraud. Decided by the attorney 2026-12-22."
+  },
+  "vc-3455": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 11515.2(h): a violation of (c) is an infraction unless committed with intent to defraud. Decided by the attorney 2026-12-22."
+  },
+  "vc-4864": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.7(a)(2): any violation of section 2800 is a misdemeanor, not an infraction. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-4865": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.7(a)(2): any violation of section 2800 is a misdemeanor, not an infraction. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-4866": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.7(a)(2): any violation of section 2800 is a misdemeanor, not an infraction. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-4824": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 22658(g)(1)(C) and 40000.15: misdemeanor. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-5552": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.15 lists section 28050 as a misdemeanor. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-5551": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.15 lists section 28050.5 as a misdemeanor. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-4639": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.11(a): Division 5 (sections 11100 and following) violations are misdemeanors. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-4916": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.8 lists section 9872 as a misdemeanor. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-4863": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.77: misdemeanor. VEH 2572(b): fine up to $2,000, no jail. Approved by the attorney 2026-12-22."
+  },
+  "vc-5609": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34510.5(c): misdemeanor, fine up to $5,000, no jail. Approved by the attorney 2026-12-22."
+  },
+  "vc-5610": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34510.5(c): misdemeanor, fine up to $5,000, no jail. Approved by the attorney 2026-12-22."
+  },
+  "vc-5611": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34510.5(c): misdemeanor, fine up to $5,000, no jail. Approved by the attorney 2026-12-22."
+  },
+  "vc-5612": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34510.5(c): misdemeanor, fine up to $5,000, no jail. Approved by the attorney 2026-12-22."
+  },
+  "vc-5585": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.22(a) lists 34501.14(c) as a misdemeanor. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "vc-5586": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 40000.26 lists 34501.14(d) as a misdemeanor. VEH 42002: up to six months or $1,000 when no other penalty is stated. Approved by the attorney 2026-12-22."
+  },
+  "hn-4513": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. HNC 668(b)(3)(A): misdemeanor, up to six months or $1,000. Approved by the attorney 2026-12-22."
+  },
+  "bp-1505": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 19220: any violation of the chapter is a misdemeanor, three to six months or a $500 to $1,500 fine. Approved by the attorney 2026-12-22."
+  },
+  "bp-1551": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2538.42: any violation of the article is a misdemeanor, 10 days to one year or a fine. Approved by the attorney 2026-12-22."
+  },
+  "bp-1552": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. BPC 2533.3: any violation of the chapter is a misdemeanor, up to six months or $1,000. Approved by the attorney 2026-12-22."
+  },
+  "fg-5130": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12000(a): misdemeanor; section 4652 is not on the infraction list in 12000(b). FGC 12002(a): up to six months or $1,000. Approved by the attorney 2026-12-22."
+  },
+  "fg-5131": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FGC 12000(a): misdemeanor; section 4652.5 is not on the infraction list in 12000(b). FGC 12002(a): up to six months or $1,000. Approved by the attorney 2026-12-22."
+  },
+  "fa-5159": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. FAC 9: misdemeanor unless another penalty is stated, and none is. PC 19: up to six months or $1,000. Approved by the attorney 2026-12-22."
+  },
+  "pc-7": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PC 308(b): fine, or county jail up to 30 days. An infraction cannot carry jail (PC 19.6). Approved by the attorney 2026-12-22."
+  },
+  "pr-1089": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PRC 14591(b)(2): $950 or less carries up to six months or $1,000. The infraction in 14591(a) excludes subdivision (b). Approved by the attorney 2026-12-22."
+  },
+  "pr-1090": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PRC 14591(b)(2): $950 or less carries up to six months or $1,000. The infraction in 14591(a) excludes subdivision (b). Approved by the attorney 2026-12-22."
+  },
+  "pr-1091": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PRC 14591(b)(2): $950 or less carries up to six months or $1,000. The infraction in 14591(a) excludes subdivision (b). Approved by the attorney 2026-12-22."
+  },
+  "pr-1092": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PRC 14591(b)(2): $950 or less carries up to six months or $1,000. The infraction in 14591(a) excludes subdivision (b). Approved by the attorney 2026-12-22."
+  },
+  "pr-1093": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PRC 14591(b)(2): $950 or less carries up to six months or $1,000. The infraction in 14591(a) excludes subdivision (b). Approved by the attorney 2026-12-22."
+  },
+  "pr-4366": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PRC 14591(b)(2): $950 or less carries up to six months or $1,000. The infraction in 14591(a) excludes subdivision (b). Approved by the attorney 2026-12-22."
+  },
+  "pr-1094": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. PRC 14591(b)(2): $950 or less carries up to six months or $1,000. The infraction in 14591(a) excludes subdivision (b). Approved by the attorney 2026-12-22."
+  },
+  "vc-5623": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34520(i): willful violation is a misdemeanor, up to six months and a fine up to $5,000. A violation that is not willful is an infraction (VEH 40000.1). Decided by the attorney 2026-12-22."
+  },
+  "vc-5625": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34520(i): willful violation is a misdemeanor, up to six months and a fine up to $5,000. A violation that is not willful is an infraction (VEH 40000.1). Decided by the attorney 2026-12-22."
+  },
+  "vc-5626": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. VEH 34520(i): willful violation is a misdemeanor, up to six months and a fine up to $5,000. A violation that is not willful is an infraction (VEH 40000.1). Decided by the attorney 2026-12-22."
+  },
+  "bp-1538": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "pc-4405": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "pc-4406": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "pc-4473": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "pc-4486": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "pc-4487": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "pc-4401": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  },
+  "pc-4192": {
+   "reading": "fixed",
+   "note": "Corrected 2026-12-22. Fine only, and the statute does not call it an infraction. PC 17(a). Tracy v. Municipal Court (1978) 22 Cal.3d 760, 765-766: a non-felony is a misdemeanor however it is punished, unless the Legislature classifies it as an infraction. Decided by the attorney 2026-12-22."
+  }
+ }
+}
